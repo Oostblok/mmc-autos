@@ -1,13 +1,11 @@
 {
-  "updated": "2026-11-29T09:55:33.067Z",
+  "updated": "2026-11-30T11:10:57.969Z",
   "cars": [
     {
       "id": "1706950",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-4-5-s-automaat/o/1706950",
       "image": "https://www.schadeautos.nl/cache/picture/15/1706950/21a4f79e1aea6d5edd4ba1905148c1c6~v159501820.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Porsche Cayenne",
       "type": "4.5 S automaat",
       "price": "1950",
@@ -29,9 +27,7 @@
       "id": "1822559",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-rapid-1-4-tsi-greentech-elegance-businessline-dsg/o/1822559",
       "image": "https://www.schadeautos.nl/cache/picture/15/1822559/d39961daf693313fb8d84bcc567e191a~v193800722.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Skoda Rapid",
       "type": "1.4 TSI Greentech Elegance Businessline DSG",
       "price": "3500",
@@ -52,9 +48,7 @@
       "id": "1815241",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-2-tce-serie-signature-exclusiv-automaat/o/1815241",
       "image": "https://www.schadeautos.nl/cache/picture/15/1815241/976e948e1ba1b2c2bcaaaf4dad3ae3df~v191887453.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Renault Mégane",
       "type": "1.2 TCe Série Signature Exclusiv Automaat",
       "price": "5800",
@@ -77,7 +71,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-puretech-allure-automaat/o/1825798",
       "image": "https://www.schadeautos.nl/cache/picture/15/1825798/efc20daf3c0f19a9a59c99fa448852c3~v194563283.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 4.450"
       ],
       "title": "Peugeot 208",
@@ -101,9 +94,7 @@
       "id": "1729069",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-astra-1-2-turbo-81kw/o/1729069",
       "image": "https://www.schadeautos.nl/cache/picture/15/1729069/8529445bd19b24ee2c867cf5b2884fbf~v169793948.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Opel Astra",
       "type": "ASTRA 1.2 turbo 81kW",
       "price": "2950",
@@ -123,7 +114,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-180-lease-edition-ambition/o/1819383",
       "image": "https://www.schadeautos.nl/cache/picture/15/1819383/15bf8df22ae90c1c62b0434c196b0fec~v193020167.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 5.150"
       ],
       "title": "Mercedes A‑klasse",
@@ -148,9 +138,7 @@
       "id": "1817584",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-v-60-2-4-d5-twin-engine-r-design-automaat-hybrid/o/1817584",
       "image": "https://www.schadeautos.nl/cache/picture/15/1817584/46c96f930711e108b0bb284e604b54e3~v192496401.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Volvo V‑60",
       "type": "2.4 D5 Twin Engine R-Design Automaat Hybrid",
       "price": "4750",
@@ -172,7 +160,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-plus-1-2-tsi-trendline-bluemotion/o/1830177",
       "image": "https://www.schadeautos.nl/cache/picture/15/1830177/09e05eed5234c802f2a352e7b841a5ab~v195693747.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 1.750"
       ],
       "title": "Volkswagen Golf plus",
@@ -197,9 +184,7 @@
       "id": "1830174",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/opel-combo-1-6d-l2h1-innovation/o/1830174",
       "image": "https://www.schadeautos.nl/cache/picture/15/1830174/34ed16beb51128bc50a091311efd06d2~v195692933.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Opel Combo",
       "type": "1.6D L2H1 Innovation",
       "price": "4950",
@@ -215,29 +200,6 @@
       "damage": "achterscherm\ndeur voor\ndorpel\nalle airbags oké\nbestelwagen is verrijdbaar\nbestelwagen kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "combo-16d-l2h1-innovation-16d-l2h1-innovation",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1830174/89a6c065fd67d950095844474f488ea2~v195692933.jpg"
-    },
-    {
-      "id": "1829486",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-cx-5-2-0-gt-m-4wd-automaat/o/1829486",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1829486/c4351d5248b26b0e109f6bdb63c9ae0a~v195536188.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Mazda CX‑5",
-      "type": "2.0 GT-M 4WD Automaat",
-      "year": "2013",
-      "fuelType": "benzine",
-      "mileage": "204748",
-      "make": "Mazda",
-      "model": "CX-5 2.0 GT-M 4WD Automaat",
-      "gearbox": "automaat",
-      "engineSize": "1998 CC",
-      "power": "118 kW",
-      "color": "grijs",
-      "bodyType": "stationwagon",
-      "damage": "bumper\nkoplamp links\nvoorscherm\ndeur achter\ndeur voor\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "cx-5-20-gt-m-4wd-automaat-20-gt-m-4wd-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829486/5d65cc58b5a2f4fc8524d9d12db3e74c~v195536188.jpg"
     },
     {
       "id": "1829477",
@@ -306,28 +268,6 @@
       "damage": "achterscherm\nachterscherm\nachterklep\nachterlichten rechts\nachterschade\nbumper\nalle airbags oké\nbestelwagen is verrijdbaar\nbestelwagen kan rijdend mee\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "transit-courier-van-courier-10-ecoboost-limited-automaat-courier-10-ecoboost-limited-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829462/c1d70c36145fc450c7c1bb38ab261997~v195534441.jpg"
-    },
-    {
-      "id": "1829458",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse-180-ambition-comfort-automaat/o/1829458",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1829458/e19024a829a09ced4b41787a5158ec61~v195533884.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Mercedes B‑klasse",
-      "type": "180 Ambition Comfort automaat",
-      "year": "2014",
-      "fuelType": "benzine",
-      "mileage": "175212",
-      "make": "Mercedes",
-      "model": "B-klasse 180 Ambition Comfort automaat",
-      "gearbox": "automaat",
-      "engineSize": "1595 CC",
-      "power": "90 kW",
-      "color": "grijs",
-      "damage": "bumper\nkoplamp rechts\nmotorkap\nradiateur kapot\nvoorruit\nvoorschade\nvoorscherm\nairbags voor stuk\nchassis oké\nrecht op de wielen",
-      "slug": "b-klasse-180-ambition-comfort-automaat-180-ambition-comfort-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829458/9135c3c2e22ff6ce114e88a64c9c571d~v195533884.jpg"
     },
     {
       "id": "1829450",
@@ -439,28 +379,6 @@
       "damage": "bumper\nkoplampen\nmotorkap\nvoorschade\nairbags voor stuk\ngordelspanner links stuk\nauto is verrijdbaar\nmotor loopt\nrecht op de wielen",
       "slug": "crossland-x-12-turbo-innovation-x-12-turbo-innovation",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1773286/8bcec28f12097228efd774c3ae7be6c8~v179177288.jpg"
-    },
-    {
-      "id": "1829136",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-camry-essence-automaat/o/1829136",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1829136/2c81c58c3b2a49c00ee53332c5259d1e~v195463532.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Toyota Camry",
-      "type": "Essence Automaat",
-      "year": "2017",
-      "fuelType": "benzine",
-      "mileage": "124979",
-      "make": "Toyota",
-      "model": "Camry Essence Automaat",
-      "gearbox": "automaat",
-      "engineSize": "2494 CC",
-      "color": "wit",
-      "bodyType": "sedan",
-      "damage": "achterscherm\ndeur achter\nvoorscherm\ndakairbag stuk\nstoelairbag links stuk\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "camry-essence-automaat-essence-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829136/4561fdc31652212f9ba5e140c3618d28~v195463532.jpg"
     },
     {
       "id": "1829134",
@@ -1411,28 +1329,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1772258/c2b3d7534bb4aa272c2d70c73e7e09d3~v178670823.jpg"
     },
     {
-      "id": "1809158",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2-puretech-shine/o/1809158",
-      "image": "https://www.schadeautos.nl/picture/15/o/1809158/2d14f712e4a7236f602aee82ee1f31e2~v190177879.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Citroën C3",
-      "type": "1.2 PureTech Shine",
-      "year": "2018",
-      "fuelType": "benzine",
-      "mileage": "92454",
-      "make": "Citroën",
-      "model": "C3 1.2 PureTech Shine",
-      "gearbox": "handgeschakeld",
-      "engineSize": "1199 CC",
-      "color": "grijs",
-      "bodyType": "hatchback",
-      "damage": "motorkap\nvoorruit\nvoorschade\nvoorscherm\nairbags voor stuk\ngordelspanner links stuk\ngordelspanner rechts stuk\nmotor loopt",
-      "slug": "c3-12-puretech-shine-12-puretech-shine",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1809158/4ae33d96776441edf1a801d9c5773274~v190177879.jpg"
-    },
-    {
       "id": "1741113",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-530i-high-executive-automaat/o/1741113",
       "image": "https://www.schadeautos.nl/cache/picture/15/1741113/0231b2a4c9771ee15517e5014dbc3b8b~v169793429.jpg",
@@ -1619,7 +1515,7 @@
     {
       "id": "1719043",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-0-tce-zen/o/1719043",
-      "image": "https://www.schadeautos.nl/picture/15/o/1719043/f85727a1364a52a2f505e926148ae516~v162784423.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1719043/601cfde3b859e2fa2c1cd65f19daba2d~v162784423.jpg",
       "labels": [],
       "title": "Renault Clio",
       "type": "1.0 TCe Zen",
@@ -1729,7 +1625,7 @@
     {
       "id": "1748394",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mitsubishi-space-star-1-0-cool/o/1748394",
-      "image": "https://www.schadeautos.nl/picture/15/o/1748394/d88d0a7ad0face79d43641911c70a9ba~v171863002.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1748394/5be86a164f073cf80077705b7502e065~v171863002.jpg",
       "labels": [
         "exportprijs€ 1.750"
       ],
@@ -2174,7 +2070,7 @@
     {
       "id": "1706896",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-berlingo-1-6-vti-120-multispace/o/1706896",
-      "image": "https://www.schadeautos.nl/picture/15/o/1706896/237e1419f9bd3ac13670f508e2e6b597~v159498155.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1706896/85e7e75180cdc9847c17feaecbc53441~v159498155.jpg",
       "labels": [],
       "title": "Citroën Berlingo",
       "type": "1.6 VTi 120 Multispace",
