@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:45:55.371Z",
+  "updated": "2026-12-02T23:57:27.674Z",
   "cars": [
     {
       "id": "1829129",
@@ -1004,18 +1004,16 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-0-9-tce-eco-night-day/o/1794184",
       "image": "https://www.schadeautos.nl/cache/picture/15/1794184/cb7f02eab75a29f8bf3d86b2e96c1bda~v185490995.jpg",
       "labels": [
-        "exportprijs€ 2.750"
+        "verkocht"
       ],
       "title": "Renault Clio",
       "type": "0.9 TCe ECO Night&Day",
-      "price": "3150",
       "year": "2016",
       "fuelType": "benzine",
       "mileage": "93826",
       "make": "Renault",
       "model": "Clio 0.9 TCe ECO Night&Day",
       "gearbox": "handgeschakeld",
-      "exportPrice": "2750",
       "engineSize": "898 CC",
       "color": "wit",
       "bodyType": "hatchback",
@@ -1471,29 +1469,6 @@
       "damage": "deur achter\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "ml-320-cdi-4matic-automaat-320-cdi-4matic-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826039/2748c1a1d93d93c5bff968352f39ab06~v194587721.jpg"
-    },
-    {
-      "id": "1825823",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-3008-1-2-puretech-crossway-automaat/o/1825823",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1825823/8b0e15a718189e9aeff8e62e27739021~v194564256.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Peugeot 3008",
-      "type": "1.2 PureTech Crossway automaat",
-      "year": "2019",
-      "fuelType": "benzine",
-      "mileage": "90048",
-      "make": "Peugeot",
-      "model": "3008 1.2 PureTech Crossway automaat",
-      "gearbox": "automaat",
-      "engineSize": "1199 CC",
-      "power": "96 kW",
-      "color": "zwart",
-      "bodyType": "mpv",
-      "damage": "bumper\nkoplamp rechts\nmotorkap\nradiateur kapot\nvoorscherm\nwielophanging rechts\nairbags voor stuk\ngordelspanner links stuk\ngordelspanner rechts stuk\nauto is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
-      "slug": "3008-12-puretech-crossway-automaat-12-puretech-crossway-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1825823/9a07798aedc0db1d5a0ece9eaaf1ef90~v194564256.jpg"
     },
     {
       "id": "1825782",
