@@ -1,13 +1,128 @@
 {
-  "updated": "2026-12-04T02:55:30.677Z",
+  "updated": "2026-12-05T10:18:00.337Z",
   "cars": [
+    {
+      "id": "1833150",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-6-gdi-dynamicline/o/1833150",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1833150/1e932151d842113e9d784df2e9f5b445~v196401116.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 4.950"
+      ],
+      "title": "Kia Ceed",
+      "type": "1.6 GDI DynamicLine",
+      "price": "6989",
+      "year": "2016",
+      "fuelType": "benzine",
+      "mileage": "143728",
+      "make": "Kia",
+      "model": "Ceed 1.6 GDI DynamicLine",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "4950",
+      "engineSize": "1591 CC",
+      "power": "99 kW",
+      "color": "wit",
+      "bodyType": "stationwagon",
+      "damage": "deur achter\ndeur voor\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "ceed-16-gdi-dynamicline-16-gdi-dynamicline",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833150/ef0ab1479d2f55b26df7f321d182d046~v196401116.jpg"
+    },
+    {
+      "id": "1833147",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-jetta-1-4-tsi-hybrid-comfortline-automaat/o/1833147",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1833147/4cd0cd7631075646402ffa963a14ffdc~v196400295.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Volkswagen Jetta",
+      "type": "1.4 TSI Hybrid Comfortline Automaat",
+      "price": "3250",
+      "year": "2013",
+      "fuelType": "hybride benzine",
+      "mileage": "180319",
+      "make": "Volkswagen",
+      "model": "Jetta 1.4 TSI Hybrid Comfortline Automaat",
+      "gearbox": "automaat",
+      "engineSize": "1395 CC",
+      "color": "grijs",
+      "bodyType": "sedan",
+      "damage": "bumper\nmotorkap\nachterklep\nbumper\nairbags voor stuk\ngordelspanner links stuk\ngordelspanner rechts stuk\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "jetta-14-tsi-hybrid-comfortline-automaat-14-tsi-hybrid-comfortline-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833147/bbf8c60fca9a0cbcd79d1ed5fbb71156~v196400295.jpg"
+    },
+    {
+      "id": "1833138",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-4-tsi-gte-automaat/o/1833138",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1833138/4c3b52f8e30d9dad946fae3a2b28a4b2~v196399695.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Volkswagen Golf",
+      "type": "1.4 TSI GTE Automaat",
+      "price": "4850",
+      "year": "2015",
+      "fuelType": "hybride benzine",
+      "mileage": "204948",
+      "make": "Volkswagen",
+      "model": "Golf 1.4 TSI GTE Automaat",
+      "gearbox": "automaat",
+      "engineSize": "1395 CC",
+      "color": "zwart",
+      "bodyType": "stationwagon",
+      "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "golf-14-tsi-gte-automaat-14-tsi-gte-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833138/f4e7e60036c13f7e0d5d386bc498e7a3~v196399695.jpg"
+    },
+    {
+      "id": "1833136",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-leon-1-5-tsi-fr/o/1833136",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1833136/0291efb076607ec51a2b97ec7473f519~v196398418.jpg",
+      "labels": [
+        "verkocht"
+      ],
+      "title": "Seat Leon",
+      "type": "1.5 TSI FR",
+      "year": "2019",
+      "fuelType": "benzine",
+      "mileage": "175795",
+      "make": "Seat",
+      "model": "Leon 1.5 TSI FR",
+      "gearbox": "handgeschakeld",
+      "engineSize": "1498 CC",
+      "power": "110 kW",
+      "color": "zwart",
+      "bodyType": "hatchback",
+      "damage": "achterscherm\ndeur achter\ndeur voor\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "leon-15-tsi-fr-15-tsi-fr",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833136/bf61f879c006d27df6e49f2fadaa951f~v196398418.jpg"
+    },
+    {
+      "id": "1833128",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-e-tron-1-4-sport-pro-line-plus/o/1833128",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1833128/2749db8c819e0c8b78a6f96a06d3bff4~v196397937.jpg",
+      "labels": [
+        "verkocht"
+      ],
+      "title": "Audi A3",
+      "type": "SPORTBACK E-TRON 1.4 Sport Pro Line plus",
+      "year": "2018",
+      "fuelType": "hybride benzine",
+      "mileage": "127839",
+      "make": "Audi",
+      "model": "A3 SPORTBACK E-TRON 1.4 Sport Pro Line plus",
+      "gearbox": "automaat",
+      "engineSize": "1395 CC",
+      "color": "zwart",
+      "bodyType": "hatchback",
+      "damage": "koplamp links\nachterscherm\nvoorscherm\nwielophanging links\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt",
+      "slug": "a3-sportback-e-tron-14-sport-pro-line-plus-sportback-e-tron-14-sport-pro-line-plus",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833128/d2129b83d59749db951f5550b80f6b4d~v196397937.jpg"
+    },
     {
       "id": "1829129",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-3-dig-t-tekna-automaat/o/1829129",
       "image": "https://www.schadeautos.nl/cache/picture/15/1829129/69f50d60cdaa06e9b054db528c045c07~v195461841.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Nissan Qashqai",
       "type": "1.3 DIG-T Tekna + , Automaat",
       "price": "8950",
@@ -29,9 +144,7 @@
       "id": "1815271",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-panda-1-2-edizione-cool/o/1815271",
       "image": "https://www.schadeautos.nl/cache/picture/15/1815271/9ba084890fae0342c9dbf87f056910a2~v191892123.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Fiat Panda",
       "type": "1.2 Edizione Cool",
       "price": "2500",
@@ -54,7 +167,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a6-avant-2-0-tfsi-s-edition-automaat/o/1800029",
       "image": "https://www.schadeautos.nl/cache/picture/15/1800029/cbb6357318087cba68eb40cdbd37ea64~v187583995.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 1.550"
       ],
       "title": "Audi A6 avant",
@@ -80,7 +192,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-1-6-gdi-hybrid-first-edition/o/1831700",
       "image": "https://www.schadeautos.nl/cache/picture/15/1831700/d4fdd495a42196559a2be359d94600bc~v196129435.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 6.750"
       ],
       "title": "Kia Niro",
@@ -103,9 +214,7 @@
       "id": "1831564",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-v-60-2-4-d6-awd-plug-in-hybrid-summum/o/1831564",
       "image": "https://www.schadeautos.nl/cache/picture/15/1831564/5ce212e29d47f0c917df4b74ebf3d3f0~v196124152.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Volvo V‑60",
       "type": "2.4 D6 AWD Plug-In Hybrid Summum",
       "price": "4250",
@@ -149,9 +258,7 @@
       "id": "1831544",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/peugeot-expert-2-0-bluehdi-180-long-asphalt-dc-automaat/o/1831544",
       "image": "https://www.schadeautos.nl/cache/picture/15/1831544/fa674f965c0549161aedfa3593c24d3d~v196123146.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Peugeot Expert",
       "type": "2.0 BlueHDI 180 Long Asphalt DC Automaat",
       "price": "6950",
@@ -195,7 +302,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-touran-1-4-tsi-trendline-7-persoons/o/1831480",
       "image": "https://www.schadeautos.nl/cache/picture/15/1831480/858e83a879da1da7e0e5f819355fbe01~v196120838.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 850"
       ],
       "title": "Volkswagen Touran",
@@ -244,7 +350,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a4-3-2-fsi-pro-line/o/1700990",
       "image": "https://www.schadeautos.nl/cache/picture/15/1700990/077ba478124db3da08f57ff0a6f441de~v157619453.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 3.200"
       ],
       "title": "Audi A4",
