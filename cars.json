@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-05T10:18:00.337Z",
+  "updated": "2026-12-06T09:58:41.607Z",
   "cars": [
+    {
+      "id": "1826041",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-6-tdi-elegance-business-line-automaat/o/1826041",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1826041/640aefbed3e3af8794e763fd9b7a8daf~v194588061.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 3.450"
+      ],
+      "title": "Skoda Octavia",
+      "type": "1.6 TDI Elegance Business Line AUTOMAAT",
+      "price": "4200",
+      "year": "2012",
+      "fuelType": "diesel",
+      "mileage": "254632",
+      "make": "Skoda",
+      "model": "Octavia 1.6 TDI Elegance Business Line AUTOMAAT",
+      "gearbox": "automaat",
+      "exportPrice": "3450",
+      "engineSize": "1598 CC",
+      "color": "wit",
+      "bodyType": "stationwagon",
+      "damage": "gebruikssporen\nparkeerschade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "octavia-16-tdi-elegance-business-line-automaat-16-tdi-elegance-business-line-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826041/2dd33fd9875e272ad5dc402a67a0f04d~v194588061.jpg"
+    },
     {
       "id": "1833150",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-6-gdi-dynamicline/o/1833150",
@@ -32,11 +57,10 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-jetta-1-4-tsi-hybrid-comfortline-automaat/o/1833147",
       "image": "https://www.schadeautos.nl/cache/picture/15/1833147/4cd0cd7631075646402ffa963a14ffdc~v196400295.jpg",
       "labels": [
-        "nieuw"
+        "verkocht"
       ],
       "title": "Volkswagen Jetta",
       "type": "1.4 TSI Hybrid Comfortline Automaat",
-      "price": "3250",
       "year": "2013",
       "fuelType": "hybride benzine",
       "mileage": "180319",
@@ -55,11 +79,10 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-4-tsi-gte-automaat/o/1833138",
       "image": "https://www.schadeautos.nl/cache/picture/15/1833138/4c3b52f8e30d9dad946fae3a2b28a4b2~v196399695.jpg",
       "labels": [
-        "nieuw"
+        "verkocht"
       ],
       "title": "Volkswagen Golf",
       "type": "1.4 TSI GTE Automaat",
-      "price": "4850",
       "year": "2015",
       "fuelType": "hybride benzine",
       "mileage": "204948",
@@ -258,10 +281,11 @@
       "id": "1831544",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/peugeot-expert-2-0-bluehdi-180-long-asphalt-dc-automaat/o/1831544",
       "image": "https://www.schadeautos.nl/cache/picture/15/1831544/fa674f965c0549161aedfa3593c24d3d~v196123146.jpg",
-      "labels": [],
+      "labels": [
+        "verkocht"
+      ],
       "title": "Peugeot Expert",
       "type": "2.0 BlueHDI 180 Long Asphalt DC Automaat",
-      "price": "6950",
       "year": "2020",
       "fuelType": "diesel",
       "mileage": "241134",
@@ -440,29 +464,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1823481/e0e65c636066945660c9d3767a5d04a6~v193963453.jpg"
     },
     {
-      "id": "1819261",
-      "link": "https://www.schadeautos.nl/nl/occasion/personenautos/bmw-3-serie-318d-corporate-lease-high-executive-automaat-schadevrij/o/1819261",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1819261/78ecdc32c2283e1d9eda9d791efc3c91~v193013478.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "BMW 3‑serie",
-      "type": "318d Corporate Lease High Executive Automaat Schadevrij",
-      "year": "2011",
-      "fuelType": "diesel",
-      "mileage": "308274",
-      "make": "BMW",
-      "model": "3-serie 318d Corporate Lease High Executive Automaat Schadevrij",
-      "gearbox": "automaat",
-      "engineSize": "1995 CC",
-      "power": "100 kW",
-      "color": "zwart",
-      "bodyType": "stationwagon",
-      "damage": "alle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen\nDorpellijst heeft wat krassen erop zie foto",
-      "slug": "3-serie-318d-corporate-lease-high-executive-automaat-schadevrij-318d-corporate-lease-high-executive-automaat-schadevrij",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1819261/6e1b46129c97d8ad759eae01ccaf965c~v193013478.jpg"
-    },
-    {
       "id": "1826122",
       "link": "https://www.schadeautos.nl/nl/occasion/bestelwagens/volkswagen-crafter-46-2-5-tdi-l2-dc-trekker-met-schotel-7-persoons-n1/o/1826122",
       "image": "https://www.schadeautos.nl/cache/picture/15/1826122/89353aac7e1e54798b46be6a6c4e722b~v194664691.jpg",
@@ -616,28 +617,6 @@
       "damage": "bumper\nachterscherm\ndeur achter\ndeur voor\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "a-klasse-180-lease-edition-ambition-180-lease-edition-ambition",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1819383/b156a42d77410784ffbcfc504b1ae55e~v193020167.jpg"
-    },
-    {
-      "id": "1817584",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-v-60-2-4-d5-twin-engine-r-design-automaat-hybrid/o/1817584",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1817584/46c96f930711e108b0bb284e604b54e3~v192496401.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Volvo V‑60",
-      "type": "2.4 D5 Twin Engine R-Design Automaat Hybrid",
-      "year": "2016",
-      "fuelType": "hybride diesel",
-      "mileage": "246118",
-      "make": "Volvo",
-      "model": "V-60 2.4 D5 Twin Engine R-Design Automaat Hybrid",
-      "gearbox": "automaat",
-      "engineSize": "2400 CC",
-      "color": "wit",
-      "bodyType": "stationwagon",
-      "damage": "bumper\nkoplamp links\nmotorkap\nvoorruit\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "v-60-24-d5-twin-engine-r-design-automaat-hybrid-24-d5-twin-engine-r-design-automaat-hybrid",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1817584/68588429baf004a01842251739e0e7cf~v192496401.jpg"
     },
     {
       "id": "1830177",
@@ -804,7 +783,7 @@
     {
       "id": "1800037",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/ford-transit-custom-dubbel-cabine-290-2-2-tdci-l2h1-trend-dc/o/1800037",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1800037/2ff6e99fc2a48a0f45b0769a2a00cc30~v187584398.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1800037/6a95b3e7998e33e0ff27c5f5fb90d46d~v187584398.jpg",
       "labels": [],
       "title": "Ford Transit Custom",
       "type": "DUBBEL CABINE 290 2.2 TDCI L2H1 Trend DC",
@@ -1526,30 +1505,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1809166/b5f1d9f92adc26904a08c3914c6f20c4~v190180016.jpg"
     },
     {
-      "id": "1826041",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-6-tdi-elegance-business-line-automaat/o/1826041",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1826041/640aefbed3e3af8794e763fd9b7a8daf~v194588061.jpg",
-      "labels": [
-        "exportprijs€ 3.950"
-      ],
-      "title": "Skoda Octavia",
-      "type": "1.6 TDI Elegance Business Line AUTOMAAT",
-      "price": "4600",
-      "year": "2012",
-      "fuelType": "diesel",
-      "mileage": "254632",
-      "make": "Skoda",
-      "model": "Octavia 1.6 TDI Elegance Business Line AUTOMAAT",
-      "gearbox": "automaat",
-      "exportPrice": "3950",
-      "engineSize": "1598 CC",
-      "color": "wit",
-      "bodyType": "stationwagon",
-      "damage": "gebruikssporen\nparkeerschade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "octavia-16-tdi-elegance-business-line-automaat-16-tdi-elegance-business-line-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826041/2dd33fd9875e272ad5dc402a67a0f04d~v194588061.jpg"
-    },
-    {
       "id": "1826039",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-ml-320-cdi-4matic-automaat/o/1826039",
       "image": "https://www.schadeautos.nl/cache/picture/15/1826039/b36b496aaf0b8f8b31c274e76e4704ae~v194587721.jpg",
@@ -1657,7 +1612,7 @@
     {
       "id": "1772258",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-fiesta-1-0-style-ultimate/o/1772258",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1772258/3a31d26b15fdedd98d5efb8b18cee3aa~v178670823.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1772258/6c08f8bc0206a93c4e5cc7ca78f0f17b~v178670823.jpg",
       "labels": [
         "verkocht"
       ],
@@ -2073,7 +2028,7 @@
     {
       "id": "1516158",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-2-tce-zen/o/1516158",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1516158/e6dec36ac891edeb6c6b7c5b21eafbfb~v100065942.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1516158/fb8dc5a3053cf8e26f6d75d8b4a78e92~v100065942.jpg",
       "labels": [
         "exportprijs€ 2.300"
       ],
@@ -2118,7 +2073,7 @@
     {
       "id": "1672051",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-c-klasse-automaat-coupe-220-cdi/o/1672051",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1672051/1c2308c6d95d59186f5afd988746a394~v157066537.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1672051/51849e8289dd88206560b011ff6638d6~v157066537.jpg",
       "labels": [
         "exportprijs€ 3.900"
       ],
@@ -2142,7 +2097,7 @@
     {
       "id": "1711911",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-galaxy-2-0-tdci-lease-platinum-7-zitplaatsen/o/1711911",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1711911/e4aace293dafc71098d583a5baf951b0~v160627131.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1711911/9b45cf2a31c14e020736e3481190b8d9~v160627131.jpg",
       "labels": [
         "exportprijs€ 2.727"
       ],
@@ -2279,7 +2234,7 @@
     {
       "id": "1721158",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-0-9-tce-limited/o/1721158",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1721158/d7e58e9ab2fbb27a1b42a54fefd584f7~v163392676.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1721158/c00cd7578ea1cb72b7e06220f8f933f7~v163392676.jpg",
       "labels": [],
       "title": "Renault Clio",
       "type": "0.9 TCe Limited",
