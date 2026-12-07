@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-06T09:58:41.607Z",
+  "updated": "2026-12-07T11:04:15.043Z",
   "cars": [
+    {
+      "id": "1833128",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-e-tron-1-4-sport-pro-line-plus/o/1833128",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1833128/2749db8c819e0c8b78a6f96a06d3bff4~v196397937.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Audi A3",
+      "type": "SPORTBACK E-TRON 1.4 Sport Pro Line plus",
+      "price": "7250",
+      "year": "2018",
+      "fuelType": "hybride benzine",
+      "mileage": "127839",
+      "make": "Audi",
+      "model": "A3 SPORTBACK E-TRON 1.4 Sport Pro Line plus",
+      "gearbox": "automaat",
+      "engineSize": "1395 CC",
+      "color": "zwart",
+      "bodyType": "hatchback",
+      "damage": "koplamp links\nachterscherm\nvoorscherm\nwielophanging links\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt",
+      "slug": "a3-sportback-e-tron-14-sport-pro-line-plus-sportback-e-tron-14-sport-pro-line-plus",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833128/d2129b83d59749db951f5550b80f6b4d~v196397937.jpg"
+    },
     {
       "id": "1826041",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-6-tdi-elegance-business-line-automaat/o/1826041",
@@ -120,28 +143,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833136/bf61f879c006d27df6e49f2fadaa951f~v196398418.jpg"
     },
     {
-      "id": "1833128",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-e-tron-1-4-sport-pro-line-plus/o/1833128",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1833128/2749db8c819e0c8b78a6f96a06d3bff4~v196397937.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Audi A3",
-      "type": "SPORTBACK E-TRON 1.4 Sport Pro Line plus",
-      "year": "2018",
-      "fuelType": "hybride benzine",
-      "mileage": "127839",
-      "make": "Audi",
-      "model": "A3 SPORTBACK E-TRON 1.4 Sport Pro Line plus",
-      "gearbox": "automaat",
-      "engineSize": "1395 CC",
-      "color": "zwart",
-      "bodyType": "hatchback",
-      "damage": "koplamp links\nachterscherm\nvoorscherm\nwielophanging links\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt",
-      "slug": "a3-sportback-e-tron-14-sport-pro-line-plus-sportback-e-tron-14-sport-pro-line-plus",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833128/d2129b83d59749db951f5550b80f6b4d~v196397937.jpg"
-    },
-    {
       "id": "1829129",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-3-dig-t-tekna-automaat/o/1829129",
       "image": "https://www.schadeautos.nl/cache/picture/15/1829129/69f50d60cdaa06e9b054db528c045c07~v195461841.jpg",
@@ -255,29 +256,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831564/b3a96ccac6ef3c9beb3d7fb1d5615c21~v196124152.jpg"
     },
     {
-      "id": "1831554",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-1-4-tfsi-cod-sport-s-line-edition/o/1831554",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1831554/69bf3cd6936b8b6b660a6d62cab21f02~v196123702.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Audi A3",
-      "type": "SPORTBACK 1.4 TFSI CoD Sport S Line Edition",
-      "year": "2017",
-      "fuelType": "benzine",
-      "mileage": "172660",
-      "make": "Audi",
-      "model": "A3 SPORTBACK 1.4 TFSI CoD Sport S Line Edition",
-      "gearbox": "handgeschakeld",
-      "engineSize": "1395 CC",
-      "power": "110 kW",
-      "color": "grijs",
-      "bodyType": "hatchback",
-      "damage": "bumper\nkoplamp links\nvoorschade\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "a3-sportback-14-tfsi-cod-sport-s-line-edition-sportback-14-tfsi-cod-sport-s-line-edition",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831554/695fa2eca6a0836367c0ba244800ecdb~v196123702.jpg"
-    },
-    {
       "id": "1831544",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/peugeot-expert-2-0-bluehdi-180-long-asphalt-dc-automaat/o/1831544",
       "image": "https://www.schadeautos.nl/cache/picture/15/1831544/fa674f965c0549161aedfa3593c24d3d~v196123146.jpg",
@@ -298,28 +276,6 @@
       "damage": "bumper\nradiateur kapot\nvoorschade\ndeur voor\nvoorscherm\ndeur voor\nalle airbags oké\nbestelwagen is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
       "slug": "expert-20-bluehdi-180-long-asphalt-dc-automaat-20-bluehdi-180-long-asphalt-dc-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831544/ceee2b0efcddd02a1c6f38247b14eedb~v196123146.jpg"
-    },
-    {
-      "id": "1831496",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-fiesta-1-25-limited/o/1831496",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1831496/dc73d144d448f14654b32a1a5971f90e~v196121392.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Ford Fiesta",
-      "type": "1.25 Limited",
-      "year": "2010",
-      "fuelType": "benzine",
-      "mileage": "134440",
-      "make": "Ford",
-      "model": "Fiesta 1.25 Limited",
-      "gearbox": "handgeschakeld",
-      "engineSize": "1242 CC",
-      "color": "grijs",
-      "bodyType": "hatchback",
-      "damage": "deur achter\ndeur voor\ndorpel\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "fiesta-125-limited-125-limited",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831496/7ad10e177dda4faff5f90d0898c13443~v196121392.jpg"
     },
     {
       "id": "1831480",
@@ -345,29 +301,6 @@
       "damage": "voorscherm\ngebruikssporen\nrondom schade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "touran-14-tsi-trendline-7-persoons-14-tsi-trendline-7-persoons",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831480/d30848ec249578c15376e7670bda7356~v196120838.jpg"
-    },
-    {
-      "id": "1831449",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-4-e-hdi-collection-egs-automaat/o/1831449",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1831449/76170b1a8a601ef47a1ebff073404171~v196120379.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Citroën C3",
-      "type": "1.4 e-HDi Collection EGS Automaat",
-      "year": "2014",
-      "fuelType": "diesel",
-      "mileage": "196578",
-      "make": "Citroën",
-      "model": "C3 1.4 e-HDi Collection EGS Automaat",
-      "gearbox": "automaat",
-      "engineSize": "1398 CC",
-      "power": "50 kW",
-      "color": "grijs",
-      "bodyType": "hatchback",
-      "damage": "deur achter\ndeur voor\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "c3-14-e-hdi-collection-egs-automaat-14-e-hdi-collection-egs-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831449/537254806874c65399119df3a00c4d43~v196120379.jpg"
     },
     {
       "id": "1700990",
@@ -783,7 +716,7 @@
     {
       "id": "1800037",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/ford-transit-custom-dubbel-cabine-290-2-2-tdci-l2h1-trend-dc/o/1800037",
-      "image": "https://www.schadeautos.nl/picture/15/o/1800037/6a95b3e7998e33e0ff27c5f5fb90d46d~v187584398.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1800037/2ff6e99fc2a48a0f45b0769a2a00cc30~v187584398.jpg",
       "labels": [],
       "title": "Ford Transit Custom",
       "type": "DUBBEL CABINE 290 2.2 TDCI L2H1 Trend DC",
@@ -1076,28 +1009,6 @@
       "damage": "deur achter\ndeur voor\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "2008-12-puretech-blue-lion-12-puretech-blue-lion",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1819241/7224f490b53a8598672acc9746fd4381~v193012497.jpg"
-    },
-    {
-      "id": "1794184",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-0-9-tce-eco-night-day/o/1794184",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1794184/cb7f02eab75a29f8bf3d86b2e96c1bda~v185490995.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Renault Clio",
-      "type": "0.9 TCe ECO Night&Day",
-      "year": "2016",
-      "fuelType": "benzine",
-      "mileage": "93826",
-      "make": "Renault",
-      "model": "Clio 0.9 TCe ECO Night&Day",
-      "gearbox": "handgeschakeld",
-      "engineSize": "898 CC",
-      "color": "wit",
-      "bodyType": "hatchback",
-      "damage": "bumper\nkoplamp links\nvoorscherm\nachterscherm\ndeur achter\ndeur voor\nalle airbags oké\nauto is verrijdbaar\nchassis oké\nmotor loopt",
-      "slug": "clio-09-tce-eco-nightandday-09-tce-eco-nightandday",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1794184/4b315a48900be32b22944ecf0c8a6d83~v185490995.jpg"
     },
     {
       "id": "1812881",
@@ -1610,28 +1521,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1779993/a54736c0e2484e18f2ddcc3693e02b15~v181087149.jpg"
     },
     {
-      "id": "1772258",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-fiesta-1-0-style-ultimate/o/1772258",
-      "image": "https://www.schadeautos.nl/picture/15/o/1772258/6c08f8bc0206a93c4e5cc7ca78f0f17b~v178670823.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Ford Fiesta",
-      "type": "1.0 Style Ultimate",
-      "year": "2016",
-      "fuelType": "benzine",
-      "mileage": "107514",
-      "make": "Ford",
-      "model": "Fiesta 1.0 Style Ultimate",
-      "gearbox": "handgeschakeld",
-      "engineSize": "998 CC",
-      "color": "grijs",
-      "bodyType": "hatchback",
-      "damage": "achterklep\nachterschade\nbumper\nreservewielbak\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "fiesta-10-style-ultimate-10-style-ultimate",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1772258/c2b3d7534bb4aa272c2d70c73e7e09d3~v178670823.jpg"
-    },
-    {
       "id": "1741113",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-530i-high-executive-automaat/o/1741113",
       "image": "https://www.schadeautos.nl/cache/picture/15/1741113/0231b2a4c9771ee15517e5014dbc3b8b~v169793429.jpg",
@@ -2028,7 +1917,7 @@
     {
       "id": "1516158",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-2-tce-zen/o/1516158",
-      "image": "https://www.schadeautos.nl/picture/15/o/1516158/fb8dc5a3053cf8e26f6d75d8b4a78e92~v100065942.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1516158/e6dec36ac891edeb6c6b7c5b21eafbfb~v100065942.jpg",
       "labels": [
         "exportprijs€ 2.300"
       ],
@@ -2073,7 +1962,7 @@
     {
       "id": "1672051",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-c-klasse-automaat-coupe-220-cdi/o/1672051",
-      "image": "https://www.schadeautos.nl/picture/15/o/1672051/51849e8289dd88206560b011ff6638d6~v157066537.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1672051/1c2308c6d95d59186f5afd988746a394~v157066537.jpg",
       "labels": [
         "exportprijs€ 3.900"
       ],
@@ -2097,7 +1986,7 @@
     {
       "id": "1711911",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-galaxy-2-0-tdci-lease-platinum-7-zitplaatsen/o/1711911",
-      "image": "https://www.schadeautos.nl/picture/15/o/1711911/9b45cf2a31c14e020736e3481190b8d9~v160627131.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1711911/e4aace293dafc71098d583a5baf951b0~v160627131.jpg",
       "labels": [
         "exportprijs€ 2.727"
       ],
@@ -2234,7 +2123,7 @@
     {
       "id": "1721158",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-0-9-tce-limited/o/1721158",
-      "image": "https://www.schadeautos.nl/picture/15/o/1721158/c00cd7578ea1cb72b7e06220f8f933f7~v163392676.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1721158/d7e58e9ab2fbb27a1b42a54fefd584f7~v163392676.jpg",
       "labels": [],
       "title": "Renault Clio",
       "type": "0.9 TCe Limited",
