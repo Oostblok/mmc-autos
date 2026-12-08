@@ -1,16 +1,112 @@
 {
-  "updated": "2026-12-07T11:04:15.043Z",
+  "updated": "2026-12-08T12:54:05.257Z",
   "cars": [
+    {
+      "id": "1833827",
+      "link": "https://www.schadeautos.nl/nl/occasion/motorfietsen/kawasaki-ninja-300-anniversary-edition/o/1833827",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1833827/c08c9017180f60ad1454e31ecf78bb3c~v196720824.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 2.900"
+      ],
+      "title": "Kawasaki",
+      "type": "Ninja 300 Anniversary Edition",
+      "price": "3000",
+      "year": "2015",
+      "fuelType": "benzine",
+      "mileage": "71790",
+      "make": "Kawasaki",
+      "model": "Ninja 300 Anniversary Edition",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "2900",
+      "engineSize": "296 CC",
+      "power": "29 kW",
+      "color": "groen",
+      "damage": "chassis oké\ncoolers oké\nmotor loopt\nmotorfiets is verrijdbaar\nmotorfiets kan rijdend mee\nrecht op de wielen",
+      "slug": "ninja-300-anniversary-edition-ninja-300-anniversary-edition",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833827/484a4771da649f4428f64185fa4dac0b~v196720824.jpg"
+    },
+    {
+      "id": "1741113",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-530i-high-executive-automaat/o/1741113",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1741113/0231b2a4c9771ee15517e5014dbc3b8b~v169793429.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "BMW 5‑serie",
+      "type": "530i High Executive Automaat",
+      "price": "9500",
+      "year": "2012",
+      "fuelType": "benzine",
+      "mileage": "154064",
+      "make": "BMW",
+      "model": "5-serie 530i High Executive Automaat",
+      "gearbox": "automaat",
+      "engineSize": "2996 CC",
+      "power": "272 pk",
+      "color": "grijs",
+      "bodyType": "stationwagon",
+      "damage": "achterscherm\ndeur achter\nvoorscherm\nachterlichten rechts\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "5-serie-530i-high-executive-automaat-530i-high-executive-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1741113/2cf2ef79b7616f7b9ca5a0615209443d~v169793429.jpg"
+    },
+    {
+      "id": "1829131",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-40-wagon-1-7-crdi-business-edition/o/1829131",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1829131/3a15381ef0393dddd50b5aac079deef6~v195462190.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 3.950"
+      ],
+      "title": "Hyundai I‑40",
+      "type": "Wagon 1.7 CRDi Business Edition",
+      "price": "4850",
+      "year": "2015",
+      "fuelType": "diesel",
+      "mileage": "265413",
+      "make": "Hyundai",
+      "model": "I-40 Wagon 1.7 CRDi Business Edition",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "3950",
+      "engineSize": "1685 CC",
+      "power": "85 kW",
+      "color": "grijs",
+      "bodyType": "stationwagon",
+      "damage": "bumper\ndeur achter\nbumper\ngebruikssporen\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "i-40-wagon-17-crdi-business-edition-wagon-17-crdi-business-edition",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829131/0849ca3c2dc105ff147b51cd86b914ea~v195462190.jpg"
+    },
+    {
+      "id": "1826039",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-ml-320-cdi-4matic-automaat/o/1826039",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1826039/b36b496aaf0b8f8b31c274e76e4704ae~v194587721.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Mercedes ML",
+      "type": "320 CDI 4MATIC automaat",
+      "price": "4300",
+      "year": "2006",
+      "fuelType": "diesel",
+      "mileage": "343638",
+      "make": "Mercedes",
+      "model": "ML 320 CDI 4MATIC automaat",
+      "gearbox": "automaat",
+      "engineSize": "2987 CC",
+      "color": "zilver",
+      "damage": "deur achter\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "ml-320-cdi-4matic-automaat-320-cdi-4matic-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826039/2748c1a1d93d93c5bff968352f39ab06~v194587721.jpg"
+    },
     {
       "id": "1833128",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-e-tron-1-4-sport-pro-line-plus/o/1833128",
       "image": "https://www.schadeautos.nl/cache/picture/15/1833128/2749db8c819e0c8b78a6f96a06d3bff4~v196397937.jpg",
       "labels": [
-        "nieuw"
+        "verkocht"
       ],
       "title": "Audi A3",
       "type": "SPORTBACK E-TRON 1.4 Sport Pro Line plus",
-      "price": "7250",
       "year": "2018",
       "fuelType": "hybride benzine",
       "mileage": "127839",
@@ -29,7 +125,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-6-tdi-elegance-business-line-automaat/o/1826041",
       "image": "https://www.schadeautos.nl/cache/picture/15/1826041/640aefbed3e3af8794e763fd9b7a8daf~v194588061.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 3.450"
       ],
       "title": "Skoda Octavia",
@@ -54,7 +149,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-6-gdi-dynamicline/o/1833150",
       "image": "https://www.schadeautos.nl/cache/picture/15/1833150/1e932151d842113e9d784df2e9f5b445~v196401116.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 4.950"
       ],
       "title": "Kia Ceed",
@@ -799,31 +893,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829134/1b2d7f078fa1e2c9835096a761da8f35~v195462702.jpg"
     },
     {
-      "id": "1829131",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-40-wagon-1-7-crdi-business-edition/o/1829131",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1829131/3a15381ef0393dddd50b5aac079deef6~v195462190.jpg",
-      "labels": [
-        "exportprijs€ 4.300"
-      ],
-      "title": "Hyundai I‑40",
-      "type": "Wagon 1.7 CRDi Business Edition",
-      "price": "5200",
-      "year": "2015",
-      "fuelType": "diesel",
-      "mileage": "265413",
-      "make": "Hyundai",
-      "model": "I-40 Wagon 1.7 CRDi Business Edition",
-      "gearbox": "handgeschakeld",
-      "exportPrice": "4300",
-      "engineSize": "1685 CC",
-      "power": "85 kW",
-      "color": "grijs",
-      "bodyType": "stationwagon",
-      "damage": "bumper\ndeur achter\nbumper\ngebruikssporen\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "i-40-wagon-17-crdi-business-edition-wagon-17-crdi-business-edition",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829131/0849ca3c2dc105ff147b51cd86b914ea~v195462190.jpg"
-    },
-    {
       "id": "1696861",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-s-1-6-chili/o/1696861",
       "image": "https://www.schadeautos.nl/cache/picture/15/1696861/975634ed6104d92bd8a839f5ab99eed2~v156394201.jpg",
@@ -1015,18 +1084,16 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-5-dci-collection-schadevrij/o/1812881",
       "image": "https://www.schadeautos.nl/cache/picture/15/1812881/7277dabf6bd38693bb923aea63802f8f~v191228116.jpg",
       "labels": [
-        "exportprijs€ 2.850"
+        "verkocht"
       ],
       "title": "Renault Mégane",
       "type": "Estate 1.5 dCi Collection Schadevrij",
-      "price": "2950",
       "year": "2013",
       "fuelType": "diesel",
       "mileage": "250106",
       "make": "Renault",
       "model": "Mégane Estate 1.5 dCi Collection Schadevrij",
       "gearbox": "handgeschakeld",
-      "exportPrice": "2850",
       "engineSize": "1461 CC",
       "color": "wit",
       "bodyType": "stationwagon",
@@ -1416,26 +1483,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1809166/b5f1d9f92adc26904a08c3914c6f20c4~v190180016.jpg"
     },
     {
-      "id": "1826039",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-ml-320-cdi-4matic-automaat/o/1826039",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1826039/b36b496aaf0b8f8b31c274e76e4704ae~v194587721.jpg",
-      "labels": [],
-      "title": "Mercedes ML",
-      "type": "320 CDI 4MATIC automaat",
-      "price": "4500",
-      "year": "2006",
-      "fuelType": "diesel",
-      "mileage": "343638",
-      "make": "Mercedes",
-      "model": "ML 320 CDI 4MATIC automaat",
-      "gearbox": "automaat",
-      "engineSize": "2987 CC",
-      "color": "zilver",
-      "damage": "deur achter\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "ml-320-cdi-4matic-automaat-320-cdi-4matic-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826039/2748c1a1d93d93c5bff968352f39ab06~v194587721.jpg"
-    },
-    {
       "id": "1825782",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-slk-200-k/o/1825782",
       "image": "https://www.schadeautos.nl/cache/picture/15/1825782/3371a3b059358df9499aea0073b03ae5~v194562032.jpg",
@@ -1519,28 +1566,6 @@
       "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorschade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "c4-cactus-12-puretech-w-12-puretech-w",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1779993/a54736c0e2484e18f2ddcc3693e02b15~v181087149.jpg"
-    },
-    {
-      "id": "1741113",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-530i-high-executive-automaat/o/1741113",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1741113/0231b2a4c9771ee15517e5014dbc3b8b~v169793429.jpg",
-      "labels": [],
-      "title": "BMW 5‑serie",
-      "type": "530i High Executive Automaat",
-      "price": "9500",
-      "year": "2012",
-      "fuelType": "benzine",
-      "mileage": "154064",
-      "make": "BMW",
-      "model": "5-serie 530i High Executive Automaat",
-      "gearbox": "automaat",
-      "engineSize": "2996 CC",
-      "power": "272 pk",
-      "color": "grijs",
-      "bodyType": "stationwagon",
-      "damage": "achterscherm\ndeur achter\nvoorscherm\nachterlichten rechts\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "5-serie-530i-high-executive-automaat-530i-high-executive-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1741113/2cf2ef79b7616f7b9ca5a0615209443d~v169793429.jpg"
     },
     {
       "id": "1627062",
