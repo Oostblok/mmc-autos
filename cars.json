@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-08T12:54:05.257Z",
+  "updated": "2026-12-09T14:22:15.153Z",
   "cars": [
+    {
+      "id": "1834044",
+      "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/volkswagen-caddy-maxi-2-0-tdi-l2h1-bmt-maxi-trendline-automaat/o/1834044",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1834044/19856dc849973c196855718f2a2352f8~v196738778.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Volkswagen Caddy maxi",
+      "type": "2.0 TDI L2H1 BMT Maxi Trendline Automaat",
+      "price": "3500",
+      "year": "2017",
+      "fuelType": "diesel",
+      "mileage": "376441",
+      "make": "Volkswagen",
+      "model": "Caddy maxi 2.0 TDI L2H1 BMT Maxi Trendline Automaat",
+      "gearbox": "automaat",
+      "engineSize": "1968 CC",
+      "power": "75 kW",
+      "color": "wit",
+      "damage": "bumper\nmotorkap\nradiateur kapot\nvoorschade\nairbags voor stuk\nbestelwagen is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
+      "slug": "caddy-maxi-20-tdi-l2h1-bmt-maxi-trendline-automaat-20-tdi-l2h1-bmt-maxi-trendline-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834044/c1ec707ccedb34c2af118e53f13ea066~v196738778.jpg"
+    },
+    {
+      "id": "1834032",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/lexus-is-300h-f-sport-line-automaat/o/1834032",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1834032/0a741e4abcdf28c4265236cb43636e9e~v196738138.jpg",
+      "labels": [
+        "verkocht"
+      ],
+      "title": "Lexus IS",
+      "type": "300h F Sport Line Automaat",
+      "year": "2015",
+      "fuelType": "hybride benzine",
+      "mileage": "302340",
+      "make": "Lexus",
+      "model": "IS 300h F Sport Line Automaat",
+      "gearbox": "automaat",
+      "engineSize": "2494 CC",
+      "color": "wit",
+      "bodyType": "sedan",
+      "damage": "achterscherm\nachterklep\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "is-300h-f-sport-line-automaat-300h-f-sport-line-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834032/27ce856b79dc65828f6f65cd2b28e641~v196738138.jpg"
+    },
+    {
+      "id": "1834024",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-sportswagon-1-6-crdi-dynamicplusline-automaat/o/1834024",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1834024/8180ad42a953ecd0174dbc3db812d269~v196737724.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 5.750"
+      ],
+      "title": "Kia Ceed",
+      "type": "Sportswagon 1.6 CRDi DynamicPlusLine Automaat",
+      "price": "7500",
+      "year": "2020",
+      "fuelType": "diesel",
+      "mileage": "293349",
+      "make": "Kia",
+      "model": "Ceed Sportswagon 1.6 CRDi DynamicPlusLine Automaat",
+      "gearbox": "automaat",
+      "exportPrice": "5750",
+      "engineSize": "1598 CC",
+      "color": "zwart",
+      "bodyType": "stationwagon",
+      "damage": "dorpel\ndeur achter\ndeur voor\ndorpel\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "ceed-sportswagon-16-crdi-dynamicplusline-automaat-sportswagon-16-crdi-dynamicplusline-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834024/27d9461eb9e6e1e0602dc39cfaa115db~v196737724.jpg"
+    },
     {
       "id": "1833827",
       "link": "https://www.schadeautos.nl/nl/occasion/motorfietsen/kawasaki-ninja-300-anniversary-edition/o/1833827",
