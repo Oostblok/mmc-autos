@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:27:32.654Z",
+  "updated": "2026-12-11T17:44:07.254Z",
   "cars": [
     {
       "id": "1834825",
@@ -122,9 +122,7 @@
       "id": "1834044",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/volkswagen-caddy-maxi-2-0-tdi-l2h1-bmt-maxi-trendline-automaat/o/1834044",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834044/19856dc849973c196855718f2a2352f8~v196738778.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Volkswagen Caddy maxi",
       "type": "2.0 TDI L2H1 BMT Maxi Trendline Automaat",
       "price": "3500",
@@ -168,7 +166,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-sportswagon-1-6-crdi-dynamicplusline-automaat/o/1834024",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834024/8180ad42a953ecd0174dbc3db812d269~v196737724.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 5.750"
       ],
       "title": "Kia Ceed",
@@ -193,7 +190,6 @@
       "link": "https://www.schadeautos.nl/nl/occasion/motorfietsen/kawasaki-ninja-300-anniversary-edition/o/1833827",
       "image": "https://www.schadeautos.nl/cache/picture/15/1833827/c08c9017180f60ad1454e31ecf78bb3c~v196720824.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 2.900"
       ],
       "title": "Kawasaki",
@@ -217,9 +213,7 @@
       "id": "1741113",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-530i-high-executive-automaat/o/1741113",
       "image": "https://www.schadeautos.nl/cache/picture/15/1741113/0231b2a4c9771ee15517e5014dbc3b8b~v169793429.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "BMW 5‑serie",
       "type": "530i High Executive Automaat",
       "price": "9500",
@@ -242,7 +236,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-40-wagon-1-7-crdi-business-edition/o/1829131",
       "image": "https://www.schadeautos.nl/cache/picture/15/1829131/3a15381ef0393dddd50b5aac079deef6~v195462190.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 3.950"
       ],
       "title": "Hyundai I‑40",
@@ -267,9 +260,7 @@
       "id": "1826039",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-ml-320-cdi-4matic-automaat/o/1826039",
       "image": "https://www.schadeautos.nl/cache/picture/15/1826039/b36b496aaf0b8f8b31c274e76e4704ae~v194587721.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Mercedes ML",
       "type": "320 CDI 4MATIC automaat",
       "price": "4300",
@@ -466,28 +457,6 @@
       "damage": "motorkap\nvoorruit\ndakschade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "v-60-24-d6-awd-plug-in-hybrid-summum-24-d6-awd-plug-in-hybrid-summum",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831564/b3a96ccac6ef3c9beb3d7fb1d5615c21~v196124152.jpg"
-    },
-    {
-      "id": "1831544",
-      "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/peugeot-expert-2-0-bluehdi-180-long-asphalt-dc-automaat/o/1831544",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1831544/fa674f965c0549161aedfa3593c24d3d~v196123146.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Peugeot Expert",
-      "type": "2.0 BlueHDI 180 Long Asphalt DC Automaat",
-      "year": "2020",
-      "fuelType": "diesel",
-      "mileage": "241134",
-      "make": "Peugeot",
-      "model": "Expert 2.0 BlueHDI 180 Long Asphalt DC Automaat",
-      "gearbox": "automaat",
-      "engineSize": "1997 CC",
-      "power": "130 kW",
-      "color": "bruin",
-      "damage": "bumper\nradiateur kapot\nvoorschade\ndeur voor\nvoorscherm\ndeur voor\nalle airbags oké\nbestelwagen is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
-      "slug": "expert-20-bluehdi-180-long-asphalt-dc-automaat-20-bluehdi-180-long-asphalt-dc-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831544/ceee2b0efcddd02a1c6f38247b14eedb~v196123146.jpg"
     },
     {
       "id": "1831480",
