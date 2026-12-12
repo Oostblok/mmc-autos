@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:44:07.254Z",
+  "updated": "2026-12-12T16:36:01.194Z",
   "cars": [
     {
       "id": "1834825",
@@ -275,28 +275,6 @@
       "damage": "deur achter\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "ml-320-cdi-4matic-automaat-320-cdi-4matic-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826039/2748c1a1d93d93c5bff968352f39ab06~v194587721.jpg"
-    },
-    {
-      "id": "1833128",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-e-tron-1-4-sport-pro-line-plus/o/1833128",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1833128/2749db8c819e0c8b78a6f96a06d3bff4~v196397937.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Audi A3",
-      "type": "SPORTBACK E-TRON 1.4 Sport Pro Line plus",
-      "year": "2018",
-      "fuelType": "hybride benzine",
-      "mileage": "127839",
-      "make": "Audi",
-      "model": "A3 SPORTBACK E-TRON 1.4 Sport Pro Line plus",
-      "gearbox": "automaat",
-      "engineSize": "1395 CC",
-      "color": "zwart",
-      "bodyType": "hatchback",
-      "damage": "koplamp links\nachterscherm\nvoorscherm\nwielophanging links\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt",
-      "slug": "a3-sportback-e-tron-14-sport-pro-line-plus-sportback-e-tron-14-sport-pro-line-plus",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1833128/d2129b83d59749db951f5550b80f6b4d~v196397937.jpg"
     },
     {
       "id": "1826041",
@@ -1167,28 +1145,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1819241/7224f490b53a8598672acc9746fd4381~v193012497.jpg"
     },
     {
-      "id": "1812881",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-5-dci-collection-schadevrij/o/1812881",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1812881/7277dabf6bd38693bb923aea63802f8f~v191228116.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Renault Mégane",
-      "type": "Estate 1.5 dCi Collection Schadevrij",
-      "year": "2013",
-      "fuelType": "diesel",
-      "mileage": "250106",
-      "make": "Renault",
-      "model": "Mégane Estate 1.5 dCi Collection Schadevrij",
-      "gearbox": "handgeschakeld",
-      "engineSize": "1461 CC",
-      "color": "wit",
-      "bodyType": "stationwagon",
-      "damage": "hagelschade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "megane-estate-15-dci-collection-schadevrij-estate-15-dci-collection-schadevrij",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1812881/c5238e76590be86e55129c20aaccae2a~v191228116.jpg"
-    },
-    {
       "id": "1817607",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-2-tce-gt-line/o/1817607",
       "image": "https://www.schadeautos.nl/cache/picture/15/1817607/7304a696a5457eddc6181e32c755bbd2~v192499181.jpg",
@@ -1309,10 +1265,11 @@
       "id": "1812883",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-clk-cabrio-240-elegance-automaat/o/1812883",
       "image": "https://www.schadeautos.nl/cache/picture/15/1812883/0681332bfe1074bd3df5ce4abfbaac78~v191229554.jpg",
-      "labels": [],
+      "labels": [
+        "verkocht"
+      ],
       "title": "Mercedes CLK",
       "type": "Cabrio 240 Elegance Automaat",
-      "price": "3500",
       "year": "2003",
       "fuelType": "benzine",
       "mileage": "233272",
