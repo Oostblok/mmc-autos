@@ -1,13 +1,11 @@
 {
-  "updated": "2026-12-12T16:36:01.194Z",
+  "updated": "2026-12-13T15:38:19.604Z",
   "cars": [
     {
       "id": "1834825",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/volkswagen-crafter-35-2-0-tdi-l4h3-bm/o/1834825",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834825/9d2a58da76c4196364b70bc8fe85f7e0~v196910551.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Volkswagen Crafter",
       "type": "35 2.0 TDI L4H3 BM",
       "price": "4250",
@@ -29,9 +27,7 @@
       "id": "1834749",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-berlingo-1-6-hdi-800/o/1834749",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834749/c561a7aa5abf59fd0d159e059d6cd435~v196903324.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Citroën Berlingo",
       "type": "1.6 HDI 800",
       "price": "650",
@@ -52,9 +48,7 @@
       "id": "1834747",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/nissan-nv300-1-6-dci-95-l1h1-visia/o/1834747",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834747/cb779ad817678b2c649ad0d2f53182f5~v196903073.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Nissan NV300",
       "type": "1.6 dCi 95 L1H1 Visia",
       "price": "3850",
@@ -75,9 +69,7 @@
       "id": "1834744",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-4-reference/o/1834744",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834744/17c56a5b356be4a1890ea99688d07699~v196902350.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Seat Ibiza",
       "type": "1.4 Reference",
       "price": "900",
@@ -98,9 +90,7 @@
       "id": "1834732",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/mercedes-vito-111-cdi-functional-lang/o/1834732",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834732/ec3950991467838efe2c77b4e0e82021~v196901723.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Mercedes Vito",
       "type": "111 CDI Functional Lang",
       "price": "6250",
@@ -138,28 +128,6 @@
       "damage": "bumper\nmotorkap\nradiateur kapot\nvoorschade\nairbags voor stuk\nbestelwagen is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
       "slug": "caddy-maxi-20-tdi-l2h1-bmt-maxi-trendline-automaat-20-tdi-l2h1-bmt-maxi-trendline-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834044/c1ec707ccedb34c2af118e53f13ea066~v196738778.jpg"
-    },
-    {
-      "id": "1834032",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/lexus-is-300h-f-sport-line-automaat/o/1834032",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1834032/0a741e4abcdf28c4265236cb43636e9e~v196738138.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Lexus IS",
-      "type": "300h F Sport Line Automaat",
-      "year": "2015",
-      "fuelType": "hybride benzine",
-      "mileage": "302340",
-      "make": "Lexus",
-      "model": "IS 300h F Sport Line Automaat",
-      "gearbox": "automaat",
-      "engineSize": "2494 CC",
-      "color": "wit",
-      "bodyType": "sedan",
-      "damage": "achterscherm\nachterklep\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "is-300h-f-sport-line-automaat-300h-f-sport-line-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834032/27ce856b79dc65828f6f65cd2b28e641~v196738138.jpg"
     },
     {
       "id": "1834024",
@@ -669,7 +637,7 @@
     {
       "id": "1729069",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-astra-1-2-turbo-81kw/o/1729069",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1729069/8529445bd19b24ee2c867cf5b2884fbf~v169793948.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1729069/c4134522b995f0d969f3973d810d3181~v169793948.jpg",
       "labels": [],
       "title": "Opel Astra",
       "type": "ASTRA 1.2 turbo 81kW",
@@ -1465,7 +1433,7 @@
     {
       "id": "1792709",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretech-allure/o/1792709",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1792709/ab36ea5a60aecea8e21b2bb6070c7724~v184901638.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1792709/74e4c6cbe2f6927ea282cf934978525e~v184901638.jpg",
       "labels": [],
       "title": "Peugeot 2008",
       "type": "1.2 Puretech Allure",
