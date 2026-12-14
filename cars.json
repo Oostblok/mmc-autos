@@ -1,6 +1,123 @@
 {
-  "updated": "2026-12-13T15:38:19.604Z",
+  "updated": "2026-12-14T16:57:12.414Z",
   "cars": [
+    {
+      "id": "1706950",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-4-5-s-automaat/o/1706950",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1706950/21a4f79e1aea6d5edd4ba1905148c1c6~v159501820.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Porsche Cayenne",
+      "type": "4.5 S automaat",
+      "price": "1850",
+      "year": "2003",
+      "fuelType": "benzine",
+      "mileage": "292338",
+      "make": "Porsche",
+      "model": "Cayenne 4.5 S automaat",
+      "gearbox": "automaat",
+      "engineSize": "4511 CC",
+      "power": "340 pk",
+      "color": "grijs",
+      "bodyType": "stationwagon",
+      "damage": "bumper\nvoorscherm\nalle airbags oké\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "cayenne-45-s-automaat-45-s-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1706950/207703d02d50721b455d5568bcace6db~v159501820.jpg"
+    },
+    {
+      "id": "1729069",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-astra-1-2-turbo-81kw/o/1729069",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1729069/8529445bd19b24ee2c867cf5b2884fbf~v169793948.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Opel Astra",
+      "type": "ASTRA 1.2 turbo 81kW",
+      "price": "2750",
+      "year": "2019",
+      "fuelType": "benzine",
+      "mileage": "125377",
+      "make": "Opel",
+      "model": "Astra ASTRA 1.2 turbo 81kW",
+      "gearbox": "handgeschakeld",
+      "color": "zilver",
+      "damage": "motorschade\nbumper\nalle airbags oké\nauto is verrijdbaar\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen\nheeft motorschade maar start nog wel",
+      "slug": "astra-astra-12-turbo-81kw-astra-12-turbo-81kw",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1729069/bff013dd82ffb8242f892303cdc638f5~v169793948.jpg"
+    },
+    {
+      "id": "1659179",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-grand-c-max-1-0-titanium-7persoons/o/1659179",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1659179/33e42072fcfed2c008d4744b85609776~v144727378.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 1.100"
+      ],
+      "title": "Ford Grand C‑Max",
+      "type": "1.0 Titanium 7persoons",
+      "price": "1850",
+      "year": "2013",
+      "fuelType": "benzine",
+      "mileage": "256403",
+      "make": "Ford",
+      "model": "Grand C-Max 1.0 Titanium 7persoons",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "1100",
+      "engineSize": "998 CC",
+      "color": "bruin",
+      "damage": "bumper\nkoplamp links\nmotorkap\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen\nkrassen op linker voorscherm",
+      "slug": "grand-c-max-10-titanium-7persoons-10-titanium-7persoons",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1659179/71bf541da9a5450ba7721902be29e1ab~v144727378.jpg"
+    },
+    {
+      "id": "1823481",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-1-5-ecoboost-titanium/o/1823481",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1823481/adb053a0a22c4739899013d19edbfac0~v193963453.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 6.350"
+      ],
+      "title": "Ford Kuga",
+      "type": "1.5 EcoBoost Titanium",
+      "price": "8650",
+      "year": "2019",
+      "fuelType": "benzine",
+      "mileage": "152729",
+      "make": "Ford",
+      "model": "Kuga 1.5 EcoBoost Titanium",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "6350",
+      "engineSize": "1498 CC",
+      "color": "rood",
+      "bodyType": "mpv",
+      "damage": "bumper\nkoplamp links\nmotorkap\nvoorscherm\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "kuga-15-ecoboost-titanium-15-ecoboost-titanium",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1823481/e0e65c636066945660c9d3767a5d04a6~v193963453.jpg"
+    },
+    {
+      "id": "1829468",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-1-4-tfsi-cod-sport-advance-sport-automaat/o/1829468",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1829468/e6cbc8bfbd61cb2a96eed599013a0a04~v195534880.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Audi Q3",
+      "type": "1.4 TFSI CoD Sport Advance Sport Automaat",
+      "price": "5850",
+      "year": "2018",
+      "fuelType": "benzine",
+      "mileage": "133467",
+      "make": "Audi",
+      "model": "Q3 1.4 TFSI CoD Sport Advance Sport Automaat",
+      "gearbox": "automaat",
+      "engineSize": "1395 CC",
+      "power": "110 kW",
+      "color": "zwart",
+      "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorruit\nachterscherm\nwielophanging links\ndeur voor\nvoorscherm\nachterklep\nachterlichten links\nairbags voor stuk\ndakairbag stuk\nauto is verrijdbaar\nchassis oké\ncoolers oké\nmotor loopt",
+      "slug": "q3-14-tfsi-cod-sport-advance-sport-automaat-14-tfsi-cod-sport-advance-sport-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829468/6a9587e6eda6da2265715e9da137dc0a~v195534880.jpg"
+    },
     {
       "id": "1834825",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/volkswagen-crafter-35-2-0-tdi-l4h3-bm/o/1834825",
@@ -112,10 +229,11 @@
       "id": "1834044",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/volkswagen-caddy-maxi-2-0-tdi-l2h1-bmt-maxi-trendline-automaat/o/1834044",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834044/19856dc849973c196855718f2a2352f8~v196738778.jpg",
-      "labels": [],
+      "labels": [
+        "verkocht"
+      ],
       "title": "Volkswagen Caddy maxi",
       "type": "2.0 TDI L2H1 BMT Maxi Trendline Automaat",
-      "price": "3500",
       "year": "2017",
       "fuelType": "diesel",
       "mileage": "376441",
@@ -500,30 +618,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1822381/61b1f2fcbd2ca470dc05476e043cc460~v193783259.jpg"
     },
     {
-      "id": "1823481",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-1-5-ecoboost-titanium/o/1823481",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1823481/adb053a0a22c4739899013d19edbfac0~v193963453.jpg",
-      "labels": [
-        "exportprijs€ 6.500"
-      ],
-      "title": "Ford Kuga",
-      "type": "1.5 EcoBoost Titanium",
-      "price": "8800",
-      "year": "2019",
-      "fuelType": "benzine",
-      "mileage": "152729",
-      "make": "Ford",
-      "model": "Kuga 1.5 EcoBoost Titanium",
-      "gearbox": "handgeschakeld",
-      "exportPrice": "6500",
-      "engineSize": "1498 CC",
-      "color": "rood",
-      "bodyType": "mpv",
-      "damage": "bumper\nkoplamp links\nmotorkap\nvoorscherm\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "kuga-15-ecoboost-titanium-15-ecoboost-titanium",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1823481/e0e65c636066945660c9d3767a5d04a6~v193963453.jpg"
-    },
-    {
       "id": "1826122",
       "link": "https://www.schadeautos.nl/nl/occasion/bestelwagens/volkswagen-crafter-46-2-5-tdi-l2-dc-trekker-met-schotel-7-persoons-n1/o/1826122",
       "image": "https://www.schadeautos.nl/cache/picture/15/1826122/89353aac7e1e54798b46be6a6c4e722b~v194664691.jpg",
@@ -544,28 +638,6 @@
       "damage": "bumper\nvoorruit\ngebruikssporen\nalle airbags oké\nbestelwagen is verrijdbaar\nbestelwagen kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "crafter-46-25-tdi-l2-dc-trekker-met-schotel-7-persoons-n1-46-25-tdi-l2-dc-trekker-met-schotel-7-persoons-n1",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826122/e05b6873212c20f5b4bb0aa916e16620~v194664691.jpg"
-    },
-    {
-      "id": "1706950",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-4-5-s-automaat/o/1706950",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1706950/21a4f79e1aea6d5edd4ba1905148c1c6~v159501820.jpg",
-      "labels": [],
-      "title": "Porsche Cayenne",
-      "type": "4.5 S automaat",
-      "price": "1950",
-      "year": "2003",
-      "fuelType": "benzine",
-      "mileage": "292338",
-      "make": "Porsche",
-      "model": "Cayenne 4.5 S automaat",
-      "gearbox": "automaat",
-      "engineSize": "4511 CC",
-      "power": "340 pk",
-      "color": "grijs",
-      "bodyType": "stationwagon",
-      "damage": "bumper\nvoorscherm\nalle airbags oké\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "cayenne-45-s-automaat-45-s-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1706950/207703d02d50721b455d5568bcace6db~v159501820.jpg"
     },
     {
       "id": "1822559",
@@ -633,25 +705,6 @@
       "damage": "bumper\ndeur voor\ndorpel\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "208-12-puretech-allure-automaat-12-puretech-allure-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1825798/a8f73e8f728f3a65d27ebb19d3d7a485~v194563283.jpg"
-    },
-    {
-      "id": "1729069",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-astra-1-2-turbo-81kw/o/1729069",
-      "image": "https://www.schadeautos.nl/picture/15/o/1729069/c4134522b995f0d969f3973d810d3181~v169793948.jpg",
-      "labels": [],
-      "title": "Opel Astra",
-      "type": "ASTRA 1.2 turbo 81kW",
-      "price": "2950",
-      "year": "2019",
-      "fuelType": "benzine",
-      "mileage": "125377",
-      "make": "Opel",
-      "model": "Astra ASTRA 1.2 turbo 81kW",
-      "gearbox": "handgeschakeld",
-      "color": "zilver",
-      "damage": "motorschade\nbumper\nalle airbags oké\nauto is verrijdbaar\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen\nheeft motorschade maar start nog wel",
-      "slug": "astra-astra-12-turbo-81kw-astra-12-turbo-81kw",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1729069/bff013dd82ffb8242f892303cdc638f5~v169793948.jpg"
     },
     {
       "id": "1819383",
@@ -748,27 +801,6 @@
       "damage": "bumper\nradiateur kapot\nbumper\ngebruikssporen\nalle airbags oké\nauto is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
       "slug": "308-12-puretech-allure-12-puretech-allure",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829477/b7da3f7e8e84727e5afa03ace45fcdfb~v195535442.jpg"
-    },
-    {
-      "id": "1829468",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-1-4-tfsi-cod-sport-advance-sport-automaat/o/1829468",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1829468/e6cbc8bfbd61cb2a96eed599013a0a04~v195534880.jpg",
-      "labels": [],
-      "title": "Audi Q3",
-      "type": "1.4 TFSI CoD Sport Advance Sport Automaat",
-      "price": "5850",
-      "year": "2018",
-      "fuelType": "benzine",
-      "mileage": "133467",
-      "make": "Audi",
-      "model": "Q3 1.4 TFSI CoD Sport Advance Sport Automaat",
-      "gearbox": "automaat",
-      "engineSize": "1395 CC",
-      "power": "110 kW",
-      "color": "zwart",
-      "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorruit\nachterscherm\nwielophanging links\ndeur voor\nvoorscherm\nachterklep\nachterlichten links\nairbags voor stuk\ndakairbag stuk\nauto is verrijdbaar\nchassis oké\ncoolers oké\nmotor loopt",
-      "slug": "q3-14-tfsi-cod-sport-advance-sport-automaat-14-tfsi-cod-sport-advance-sport-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829468/6a9587e6eda6da2265715e9da137dc0a~v195534880.jpg"
     },
     {
       "id": "1829462",
@@ -1433,7 +1465,7 @@
     {
       "id": "1792709",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretech-allure/o/1792709",
-      "image": "https://www.schadeautos.nl/picture/15/o/1792709/74e4c6cbe2f6927ea282cf934978525e~v184901638.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1792709/ab36ea5a60aecea8e21b2bb6070c7724~v184901638.jpg",
       "labels": [],
       "title": "Peugeot 2008",
       "type": "1.2 Puretech Allure",
@@ -1625,29 +1657,6 @@
       "damage": "achterklep\nbumper\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "spark-12-16v-ltz-12-16v-ltz",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1791697/fefc298142fd4f5af0bdcbf032a094bd~v184573033.jpg"
-    },
-    {
-      "id": "1659179",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-grand-c-max-1-0-titanium-7persoons/o/1659179",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1659179/33e42072fcfed2c008d4744b85609776~v144727378.jpg",
-      "labels": [
-        "exportprijs€ 1.200"
-      ],
-      "title": "Ford Grand C‑Max",
-      "type": "1.0 Titanium 7persoons",
-      "price": "1950",
-      "year": "2013",
-      "fuelType": "benzine",
-      "mileage": "256403",
-      "make": "Ford",
-      "model": "Grand C-Max 1.0 Titanium 7persoons",
-      "gearbox": "handgeschakeld",
-      "exportPrice": "1200",
-      "engineSize": "998 CC",
-      "color": "bruin",
-      "damage": "bumper\nkoplamp links\nmotorkap\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen\nkrassen op linker voorscherm",
-      "slug": "grand-c-max-10-titanium-7persoons-10-titanium-7persoons",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1659179/71bf541da9a5450ba7721902be29e1ab~v144727378.jpg"
     },
     {
       "id": "1664022",
