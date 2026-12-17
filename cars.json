@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-16T13:14:19.933Z",
+  "updated": "2026-12-17T08:07:52.946Z",
   "cars": [
+    {
+      "id": "1815241",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-2-tce-serie-signature-exclusiv-automaat/o/1815241",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1815241/976e948e1ba1b2c2bcaaaf4dad3ae3df~v191887453.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Renault Mégane",
+      "type": "1.2 TCe Série Signature Exclusiv Automaat",
+      "price": "5600",
+      "year": "2017",
+      "fuelType": "benzine",
+      "mileage": "109042",
+      "make": "Renault",
+      "model": "Mégane 1.2 TCe Série Signature Exclusiv Automaat",
+      "gearbox": "automaat",
+      "engineSize": "1197 CC",
+      "power": "131 pk",
+      "color": "zwart",
+      "bodyType": "hatchback",
+      "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorruit\nvoorschade\nvoorscherm\nairbags voor stuk\ngordelspanner links stuk\ngordelspanner rechts stuk\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "megane-12-tce-serie-signature-exclusiv-automaat-12-tce-serie-signature-exclusiv-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1815241/69f98f4a85567b737555c586df66c41d~v191887453.jpg"
+    },
+    {
+      "id": "1826041",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-6-tdi-elegance-business-line-automaat/o/1826041",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1826041/640aefbed3e3af8794e763fd9b7a8daf~v194588061.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 2.950"
+      ],
+      "title": "Skoda Octavia",
+      "type": "1.6 TDI Elegance Business Line AUTOMAAT",
+      "price": "3800",
+      "year": "2012",
+      "fuelType": "diesel",
+      "mileage": "254632",
+      "make": "Skoda",
+      "model": "Octavia 1.6 TDI Elegance Business Line AUTOMAAT",
+      "gearbox": "automaat",
+      "exportPrice": "2950",
+      "engineSize": "1598 CC",
+      "color": "wit",
+      "bodyType": "stationwagon",
+      "damage": "gebruikssporen\nparkeerschade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "octavia-16-tdi-elegance-business-line-automaat-16-tdi-elegance-business-line-automaat",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826041/2dd33fd9875e272ad5dc402a67a0f04d~v194588061.jpg"
+    },
     {
       "id": "1836272",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-508-1-6-e-thp-blue-lease-executive-automaat/o/1836272",
@@ -462,30 +511,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826039/2748c1a1d93d93c5bff968352f39ab06~v194587721.jpg"
     },
     {
-      "id": "1826041",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-6-tdi-elegance-business-line-automaat/o/1826041",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1826041/640aefbed3e3af8794e763fd9b7a8daf~v194588061.jpg",
-      "labels": [
-        "exportprijs€ 3.450"
-      ],
-      "title": "Skoda Octavia",
-      "type": "1.6 TDI Elegance Business Line AUTOMAAT",
-      "price": "4200",
-      "year": "2012",
-      "fuelType": "diesel",
-      "mileage": "254632",
-      "make": "Skoda",
-      "model": "Octavia 1.6 TDI Elegance Business Line AUTOMAAT",
-      "gearbox": "automaat",
-      "exportPrice": "3450",
-      "engineSize": "1598 CC",
-      "color": "wit",
-      "bodyType": "stationwagon",
-      "damage": "gebruikssporen\nparkeerschade\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "octavia-16-tdi-elegance-business-line-automaat-16-tdi-elegance-business-line-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1826041/2dd33fd9875e272ad5dc402a67a0f04d~v194588061.jpg"
-    },
-    {
       "id": "1829129",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-3-dig-t-tekna-automaat/o/1829129",
       "image": "https://www.schadeautos.nl/cache/picture/15/1829129/69f50d60cdaa06e9b054db528c045c07~v195461841.jpg",
@@ -735,28 +760,6 @@
       "damage": "bumper\nmotorkap\nvoorschade\nalle airbags oké\nauto is verrijdbaar\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "rapid-14-tsi-greentech-elegance-businessline-dsg-14-tsi-greentech-elegance-businessline-dsg",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1822559/0f2696e1c4f165ee9ceed8f6616fbba1~v193800722.jpg"
-    },
-    {
-      "id": "1815241",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-2-tce-serie-signature-exclusiv-automaat/o/1815241",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1815241/976e948e1ba1b2c2bcaaaf4dad3ae3df~v191887453.jpg",
-      "labels": [],
-      "title": "Renault Mégane",
-      "type": "1.2 TCe Série Signature Exclusiv Automaat",
-      "price": "5800",
-      "year": "2017",
-      "fuelType": "benzine",
-      "mileage": "109042",
-      "make": "Renault",
-      "model": "Mégane 1.2 TCe Série Signature Exclusiv Automaat",
-      "gearbox": "automaat",
-      "engineSize": "1197 CC",
-      "power": "131 pk",
-      "color": "zwart",
-      "bodyType": "hatchback",
-      "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorruit\nvoorschade\nvoorscherm\nairbags voor stuk\ngordelspanner links stuk\ngordelspanner rechts stuk\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "megane-12-tce-serie-signature-exclusiv-automaat-12-tce-serie-signature-exclusiv-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1815241/69f98f4a85567b737555c586df66c41d~v191887453.jpg"
     },
     {
       "id": "1825798",
