@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:50:00.707Z",
+  "updated": "2026-12-19T07:31:47.214Z",
   "cars": [
     {
       "id": "1815241",
@@ -55,7 +55,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-508-1-6-e-thp-blue-lease-executive-automaat/o/1836272",
       "image": "https://www.schadeautos.nl/cache/picture/15/1836272/09c72907e0889fe5d15d4215e7b6e564~v197347335.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 1.950"
       ],
       "title": "Peugeot 508",
@@ -81,7 +80,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-scenic-1-2-tce-zen-7-persoons/o/1836257",
       "image": "https://www.schadeautos.nl/cache/picture/15/1836257/887023598eae03c15707443779775bbf~v197345852.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 4.200"
       ],
       "title": "Renault Scenic",
@@ -106,9 +104,7 @@
       "id": "1836233",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-cx-3-2-0-skyactiv-g-120-s/o/1836233",
       "image": "https://www.schadeautos.nl/cache/picture/15/1836233/439b4ba705d09ac431ffe5789aa53777~v197345008.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Mazda CX‑3",
       "type": "2.0 SkyActiv-G 120 S",
       "price": "5950",
@@ -129,9 +125,7 @@
       "id": "1836222",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/opel-movano-2-3-cdti-l2h3/o/1836222",
       "image": "https://www.schadeautos.nl/cache/picture/15/1836222/7d1b7ed38a356cd4c51a63ae00efa59d~v197344066.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Opel Movano",
       "type": "2.3 CDTI L2H3",
       "price": "3850",
@@ -577,18 +571,16 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-1-6-gdi-hybrid-first-edition/o/1831700",
       "image": "https://www.schadeautos.nl/cache/picture/15/1831700/d4fdd495a42196559a2be359d94600bc~v196129435.jpg",
       "labels": [
-        "exportprijs€ 6.750"
+        "verkocht"
       ],
       "title": "Kia Niro",
       "type": "1.6 GDi Hybrid First Edition",
-      "price": "6950",
       "year": "2017",
       "fuelType": "hybride benzine",
       "mileage": "252684",
       "make": "Kia",
       "model": "Niro 1.6 GDi Hybrid First Edition",
       "gearbox": "automaat",
-      "exportPrice": "6750",
       "engineSize": "1580 CC",
       "color": "blauw",
       "damage": "bumper\nachterklep\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
