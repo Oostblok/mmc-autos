@@ -1,13 +1,11 @@
 {
-  "updated": "2026-12-19T07:31:47.214Z",
+  "updated": "2026-12-20T07:40:49.678Z",
   "cars": [
     {
       "id": "1815241",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-2-tce-serie-signature-exclusiv-automaat/o/1815241",
       "image": "https://www.schadeautos.nl/cache/picture/15/1815241/976e948e1ba1b2c2bcaaaf4dad3ae3df~v191887453.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Renault Mégane",
       "type": "1.2 TCe Série Signature Exclusiv Automaat",
       "price": "5600",
@@ -30,7 +28,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-6-tdi-elegance-business-line-automaat/o/1826041",
       "image": "https://www.schadeautos.nl/cache/picture/15/1826041/640aefbed3e3af8794e763fd9b7a8daf~v194588061.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 2.950"
       ],
       "title": "Skoda Octavia",
@@ -361,28 +358,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834732/036ad0241102aca9d6d3d8d9357547a0~v196901723.jpg"
     },
     {
-      "id": "1834044",
-      "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/volkswagen-caddy-maxi-2-0-tdi-l2h1-bmt-maxi-trendline-automaat/o/1834044",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1834044/19856dc849973c196855718f2a2352f8~v196738778.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Volkswagen Caddy maxi",
-      "type": "2.0 TDI L2H1 BMT Maxi Trendline Automaat",
-      "year": "2017",
-      "fuelType": "diesel",
-      "mileage": "376441",
-      "make": "Volkswagen",
-      "model": "Caddy maxi 2.0 TDI L2H1 BMT Maxi Trendline Automaat",
-      "gearbox": "automaat",
-      "engineSize": "1968 CC",
-      "power": "75 kW",
-      "color": "wit",
-      "damage": "bumper\nmotorkap\nradiateur kapot\nvoorschade\nairbags voor stuk\nbestelwagen is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
-      "slug": "caddy-maxi-20-tdi-l2h1-bmt-maxi-trendline-automaat-20-tdi-l2h1-bmt-maxi-trendline-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834044/c1ec707ccedb34c2af118e53f13ea066~v196738778.jpg"
-    },
-    {
       "id": "1834024",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-sportswagon-1-6-crdi-dynamicplusline-automaat/o/1834024",
       "image": "https://www.schadeautos.nl/cache/picture/15/1834024/8180ad42a953ecd0174dbc3db812d269~v196737724.jpg",
@@ -706,7 +681,7 @@
     {
       "id": "1826122",
       "link": "https://www.schadeautos.nl/nl/occasion/bestelwagens/volkswagen-crafter-46-2-5-tdi-l2-dc-trekker-met-schotel-7-persoons-n1/o/1826122",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1826122/89353aac7e1e54798b46be6a6c4e722b~v194664691.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1826122/807661bb5930fe663186ca624dee256f~v194664691.jpg",
       "labels": [],
       "title": "Volkswagen Crafter",
       "type": "46 2.5 TDI L2 DC Trekker met schotel 7 persoons N1",
@@ -749,7 +724,7 @@
     {
       "id": "1825798",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-puretech-allure-automaat/o/1825798",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1825798/efc20daf3c0f19a9a59c99fa448852c3~v194563283.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1825798/e1c43ce4294c9766dae18941390da1bd~v194563283.jpg",
       "labels": [
         "verkocht"
       ],
@@ -766,7 +741,7 @@
       "bodyType": "hatchback",
       "damage": "bumper\ndeur voor\ndorpel\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "208-12-puretech-allure-automaat-12-puretech-allure-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1825798/a8f73e8f728f3a65d27ebb19d3d7a485~v194563283.jpg"
+      "lazyImage": "https://www.schadeautos.nl/picture/15/m/1825798/e1c43ce4294c9766dae18941390da1bd~v194563283.jpeg"
     },
     {
       "id": "1819383",
@@ -1525,7 +1500,7 @@
     {
       "id": "1826044",
       "link": "https://www.schadeautos.nl/nl/occasion/personenautos/bmw-3-serie-318i-high-executive-schadevrij/o/1826044",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1826044/5dc5fdba33782c8a1e20d527e7acac86~v194588740.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1826044/a841e11e629a803d9b70c0f772e7e688~v194588740.jpg",
       "labels": [],
       "title": "BMW 3‑serie",
       "type": "318i High Executive Schadevrij",
@@ -1678,7 +1653,7 @@
     {
       "id": "1664022",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-c-max-1-0-trend/o/1664022",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1664022/22c711d6557f0f68e6638775e4270474~v146456493.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1664022/549fff954611874448250d5c628f01ba~v146456493.jpg",
       "labels": [
         "exportprijs€ 2.500"
       ],
