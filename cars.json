@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:40:49.678Z",
+  "updated": "2026-12-21T08:29:48.269Z",
   "cars": [
     {
       "id": "1815241",
@@ -681,7 +681,7 @@
     {
       "id": "1826122",
       "link": "https://www.schadeautos.nl/nl/occasion/bestelwagens/volkswagen-crafter-46-2-5-tdi-l2-dc-trekker-met-schotel-7-persoons-n1/o/1826122",
-      "image": "https://www.schadeautos.nl/picture/15/o/1826122/807661bb5930fe663186ca624dee256f~v194664691.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1826122/89353aac7e1e54798b46be6a6c4e722b~v194664691.jpg",
       "labels": [],
       "title": "Volkswagen Crafter",
       "type": "46 2.5 TDI L2 DC Trekker met schotel 7 persoons N1",
@@ -720,28 +720,6 @@
       "damage": "bumper\nmotorkap\nvoorschade\nalle airbags oké\nauto is verrijdbaar\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "rapid-14-tsi-greentech-elegance-businessline-dsg-14-tsi-greentech-elegance-businessline-dsg",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1822559/0f2696e1c4f165ee9ceed8f6616fbba1~v193800722.jpg"
-    },
-    {
-      "id": "1825798",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-puretech-allure-automaat/o/1825798",
-      "image": "https://www.schadeautos.nl/picture/15/o/1825798/e1c43ce4294c9766dae18941390da1bd~v194563283.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Peugeot 208",
-      "type": "1.2 PureTech Allure Automaat",
-      "year": "2018",
-      "fuelType": "benzine",
-      "mileage": "138424",
-      "make": "Peugeot",
-      "model": "208 1.2 PureTech Allure Automaat",
-      "gearbox": "automaat",
-      "engineSize": "1199 CC",
-      "color": "wit",
-      "bodyType": "hatchback",
-      "damage": "bumper\ndeur voor\ndorpel\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "208-12-puretech-allure-automaat-12-puretech-allure-automaat",
-      "lazyImage": "https://www.schadeautos.nl/picture/15/m/1825798/e1c43ce4294c9766dae18941390da1bd~v194563283.jpeg"
     },
     {
       "id": "1819383",
@@ -1500,7 +1478,7 @@
     {
       "id": "1826044",
       "link": "https://www.schadeautos.nl/nl/occasion/personenautos/bmw-3-serie-318i-high-executive-schadevrij/o/1826044",
-      "image": "https://www.schadeautos.nl/picture/15/o/1826044/a841e11e629a803d9b70c0f772e7e688~v194588740.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1826044/5dc5fdba33782c8a1e20d527e7acac86~v194588740.jpg",
       "labels": [],
       "title": "BMW 3‑serie",
       "type": "318i High Executive Schadevrij",
@@ -1653,7 +1631,7 @@
     {
       "id": "1664022",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-c-max-1-0-trend/o/1664022",
-      "image": "https://www.schadeautos.nl/picture/15/o/1664022/549fff954611874448250d5c628f01ba~v146456493.jpg",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1664022/22c711d6557f0f68e6638775e4270474~v146456493.jpg",
       "labels": [
         "exportprijs€ 2.500"
       ],
