@@ -1,6 +1,101 @@
 {
-  "updated": "2026-12-21T08:29:48.269Z",
+  "updated": "2026-12-22T08:32:27.519Z",
   "cars": [
+    {
+      "id": "1516158",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-2-tce-zen/o/1516158",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1516158/e6dec36ac891edeb6c6b7c5b21eafbfb~v100065942.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 1.995"
+      ],
+      "title": "Renault Mégane",
+      "type": "ESTATE 1.2 TCE ZEN",
+      "price": "3095",
+      "year": "2017",
+      "fuelType": "benzine",
+      "mileage": "136663",
+      "make": "Renault",
+      "model": "Mégane ESTATE 1.2 TCE ZEN",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "1995",
+      "damage": "bumper\nmotorkap\nachterklep\nachterschade\nbumper\nalle airbags oké\nauto kan rijdend mee\nchassis oké",
+      "slug": "megane-estate-12-tce-zen-estate-12-tce-zen",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1516158/8a2550d09b096a3f49f750961adc4caa~v100065942.jpg"
+    },
+    {
+      "id": "1810810",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretech-blue-lion/o/1810810",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1810810/8448f9ff8f209d9288f348ae4d17463b~v190686284.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 2.850"
+      ],
+      "title": "Peugeot 2008",
+      "type": "1.2 PureTech Blue Lion",
+      "price": "3350",
+      "year": "2018",
+      "fuelType": "benzine",
+      "mileage": "109495",
+      "make": "Peugeot",
+      "model": "2008 1.2 PureTech Blue Lion",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "2850",
+      "engineSize": "1199 CC",
+      "color": "rood",
+      "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorruit\nvoorschade\ndeur voor\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "2008-12-puretech-blue-lion-12-puretech-blue-lion",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1810810/b1d477a35b19eb246cbfd66a438272df~v190686284.jpg"
+    },
+    {
+      "id": "1822381",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/honda-civic-2-0-e-hev-elegance/o/1822381",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1822381/5667cb28fb81753caaad62838b685091~v193783259.jpg",
+      "labels": [
+        "nieuw"
+      ],
+      "title": "Honda Civic",
+      "type": "2.0 e:HEV Elegance",
+      "price": "8900",
+      "year": "2022",
+      "fuelType": "hybride benzine",
+      "mileage": "63433",
+      "make": "Honda",
+      "model": "Civic 2.0 e:HEV Elegance",
+      "gearbox": "automaat",
+      "engineSize": "1993 CC",
+      "color": "rood",
+      "bodyType": "sedan",
+      "damage": "bumper\nkoplampen\nmotorkap\nradiateur kapot\nvoorruit\nvoorschade\nvoorscherm\nvoorscherm\nairbags voor stuk\ngordelspanner links stuk\ngordelspanner rechts stuk\nknieairbag links stuk\nknieairbag rechts stuk\nchassis oké\nmotor loopt",
+      "slug": "civic-20-ehev-elegance-20-ehev-elegance",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1822381/61b1f2fcbd2ca470dc05476e043cc460~v193783259.jpg"
+    },
+    {
+      "id": "1819383",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-180-lease-edition-ambition/o/1819383",
+      "image": "https://www.schadeautos.nl/cache/picture/15/1819383/15bf8df22ae90c1c62b0434c196b0fec~v193020167.jpg",
+      "labels": [
+        "nieuw",
+        "exportprijs€ 4.950"
+      ],
+      "title": "Mercedes A‑klasse",
+      "type": "180 Lease Edition Ambition",
+      "price": "5650",
+      "year": "2016",
+      "fuelType": "benzine",
+      "mileage": "230112",
+      "make": "Mercedes",
+      "model": "A-klasse 180 Lease Edition Ambition",
+      "gearbox": "handgeschakeld",
+      "exportPrice": "4950",
+      "engineSize": "1595 CC",
+      "power": "122 pk",
+      "color": "grijs",
+      "bodyType": "hatchback",
+      "damage": "bumper\nachterscherm\ndeur achter\ndeur voor\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
+      "slug": "a-klasse-180-lease-edition-ambition-180-lease-edition-ambition",
+      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1819383/b156a42d77410784ffbcfc504b1ae55e~v193020167.jpg"
+    },
     {
       "id": "1815241",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-2-tce-serie-signature-exclusiv-automaat/o/1815241",
@@ -364,14 +459,14 @@
       "labels": [
         "exportprijs€ 5.750"
       ],
-      "title": "Kia Ceed",
+      "title": "Kia Cee'd",
       "type": "Sportswagon 1.6 CRDi DynamicPlusLine Automaat",
       "price": "7500",
       "year": "2020",
       "fuelType": "diesel",
       "mileage": "293349",
       "make": "Kia",
-      "model": "Ceed Sportswagon 1.6 CRDi DynamicPlusLine Automaat",
+      "model": "Cee'd Sportswagon 1.6 CRDi DynamicPlusLine Automaat",
       "gearbox": "automaat",
       "exportPrice": "5750",
       "engineSize": "1598 CC",
@@ -498,10 +593,11 @@
       "id": "1815271",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-panda-1-2-edizione-cool/o/1815271",
       "image": "https://www.schadeautos.nl/cache/picture/15/1815271/9ba084890fae0342c9dbf87f056910a2~v191892123.jpg",
-      "labels": [],
+      "labels": [
+        "verkocht"
+      ],
       "title": "Fiat Panda",
       "type": "1.2 Edizione Cool",
-      "price": "2500",
       "year": "2011",
       "fuelType": "benzine",
       "mileage": "38466",
@@ -658,27 +754,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1793193/ae6f10fda49ae5d78548f27164a30fd5~v185168405.jpg"
     },
     {
-      "id": "1822381",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/honda-civic-2-0-e-hev-elegance/o/1822381",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1822381/5667cb28fb81753caaad62838b685091~v193783259.jpg",
-      "labels": [],
-      "title": "Honda Civic",
-      "type": "2.0 e:HEV Elegance",
-      "price": "9250",
-      "year": "2022",
-      "fuelType": "hybride benzine",
-      "mileage": "63433",
-      "make": "Honda",
-      "model": "Civic 2.0 e:HEV Elegance",
-      "gearbox": "automaat",
-      "engineSize": "1993 CC",
-      "color": "rood",
-      "bodyType": "sedan",
-      "damage": "bumper\nkoplampen\nmotorkap\nradiateur kapot\nvoorruit\nvoorschade\nvoorscherm\nvoorscherm\nairbags voor stuk\ngordelspanner links stuk\ngordelspanner rechts stuk\nknieairbag links stuk\nknieairbag rechts stuk\nchassis oké\nmotor loopt",
-      "slug": "civic-20-ehev-elegance-20-ehev-elegance",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1822381/61b1f2fcbd2ca470dc05476e043cc460~v193783259.jpg"
-    },
-    {
       "id": "1826122",
       "link": "https://www.schadeautos.nl/nl/occasion/bestelwagens/volkswagen-crafter-46-2-5-tdi-l2-dc-trekker-met-schotel-7-persoons-n1/o/1826122",
       "image": "https://www.schadeautos.nl/cache/picture/15/1826122/89353aac7e1e54798b46be6a6c4e722b~v194664691.jpg",
@@ -720,31 +795,6 @@
       "damage": "bumper\nmotorkap\nvoorschade\nalle airbags oké\nauto is verrijdbaar\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "rapid-14-tsi-greentech-elegance-businessline-dsg-14-tsi-greentech-elegance-businessline-dsg",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1822559/0f2696e1c4f165ee9ceed8f6616fbba1~v193800722.jpg"
-    },
-    {
-      "id": "1819383",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-180-lease-edition-ambition/o/1819383",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1819383/15bf8df22ae90c1c62b0434c196b0fec~v193020167.jpg",
-      "labels": [
-        "exportprijs€ 5.150"
-      ],
-      "title": "Mercedes A‑klasse",
-      "type": "180 Lease Edition Ambition",
-      "price": "5850",
-      "year": "2016",
-      "fuelType": "benzine",
-      "mileage": "230112",
-      "make": "Mercedes",
-      "model": "A-klasse 180 Lease Edition Ambition",
-      "gearbox": "handgeschakeld",
-      "exportPrice": "5150",
-      "engineSize": "1595 CC",
-      "power": "122 pk",
-      "color": "grijs",
-      "bodyType": "hatchback",
-      "damage": "bumper\nachterscherm\ndeur achter\ndeur voor\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "a-klasse-180-lease-edition-ambition-180-lease-edition-ambition",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1819383/b156a42d77410784ffbcfc504b1ae55e~v193020167.jpg"
     },
     {
       "id": "1830177",
@@ -1156,7 +1206,7 @@
       "color": "wit",
       "bodyType": "stationwagon",
       "damage": "deur achter\ndeur voor\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "2008-12-puretech-blue-lion-12-puretech-blue-lion",
+      "slug": "2008-12-puretech-blue-lion-12-puretech-blue-lion-1819241",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1819241/7224f490b53a8598672acc9746fd4381~v193012497.jpg"
     },
     {
@@ -1306,14 +1356,14 @@
       "labels": [
         "exportprijs€ 6.900"
       ],
-      "title": "Kia Ceed",
+      "title": "Kia Cee'd",
       "type": "Sportswagon 1.4 T-GDi GT-PlusLine",
       "price": "8400",
       "year": "2019",
       "fuelType": "benzine",
       "mileage": "157441",
       "make": "Kia",
-      "model": "Ceed Sportswagon 1.4 T-GDi GT-PlusLine",
+      "model": "Cee'd Sportswagon 1.4 T-GDi GT-PlusLine",
       "gearbox": "handgeschakeld",
       "exportPrice": "6900",
       "engineSize": "1199 CC",
@@ -1430,29 +1480,6 @@
       "damage": "bumper\nkoplamp rechts\nmotorkap\nradiateur kapot\nvoorschade\ndeur achter\ndeur voor\ndorpel\nvoorscherm\nauto is verrijdbaar\nchassis oké\nmotor loopt\nrecht op de wielen",
       "slug": "a7-sportback-30-tfsi-quattro-pro-line-plus-automaat-sportback-30-tfsi-quattro-pro-line-plus-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1737576/0ad49609709b5dd53b8a66e1c11dc74d~v168896389.jpg"
-    },
-    {
-      "id": "1810810",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretech-blue-lion/o/1810810",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1810810/8448f9ff8f209d9288f348ae4d17463b~v190686284.jpg",
-      "labels": [
-        "exportprijs€ 2.950"
-      ],
-      "title": "Peugeot 2008",
-      "type": "1.2 PureTech Blue Lion",
-      "price": "3450",
-      "year": "2018",
-      "fuelType": "benzine",
-      "mileage": "109495",
-      "make": "Peugeot",
-      "model": "2008 1.2 PureTech Blue Lion",
-      "gearbox": "handgeschakeld",
-      "exportPrice": "2950",
-      "engineSize": "1199 CC",
-      "color": "rood",
-      "damage": "bumper\nkoplamp rechts\nmotorkap\nvoorruit\nvoorschade\ndeur voor\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "2008-12-puretech-blue-lion-12-puretech-blue-lion-1810810",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1810810/b1d477a35b19eb246cbfd66a438272df~v190686284.jpg"
     },
     {
       "id": "1792709",
@@ -1718,19 +1745,19 @@
     },
     {
       "id": "1767681",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-cee-d-1-6-gdi-comfortline/o/1767681",
+      "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-6-gdi-comfortline/o/1767681",
       "image": "https://www.schadeautos.nl/cache/picture/15/1767681/a280ece5ca743583a81388b05c559661~v177391317.jpg",
       "labels": [
         "exportprijs€ 3.450"
       ],
-      "title": "Kia Cee d",
+      "title": "Kia Cee'd",
       "type": "1.6 GDI ComfortLine",
       "price": "3950",
       "year": "2015",
       "fuelType": "benzine",
       "mileage": "186218",
       "make": "Kia",
-      "model": "Cee d 1.6 GDI ComfortLine",
+      "model": "Cee'd 1.6 GDI ComfortLine",
       "gearbox": "handgeschakeld",
       "exportPrice": "3450",
       "engineSize": "1591 CC",
@@ -1738,7 +1765,7 @@
       "color": "wit",
       "bodyType": "hatchback",
       "damage": "bumper\nkoplamp links\nmotorkap\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "cee-d-16-gdi-comfortline-16-gdi-comfortline",
+      "slug": "ceed-16-gdi-comfortline-16-gdi-comfortline",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1767681/a6607fad327326c3acf8fbd8981df3ac~v177391317.jpg"
     },
     {
@@ -1930,27 +1957,6 @@
       "damage": "bumper\nachterscherm\ndeur achter\ndeur voor\nvoorscherm\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "c3-12-puretech-collection-12-puretech-collection",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1721625/8e6e148674d8de13e2e33961c17f4965~v163482439.jpg"
-    },
-    {
-      "id": "1516158",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-2-tce-zen/o/1516158",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1516158/e6dec36ac891edeb6c6b7c5b21eafbfb~v100065942.jpg",
-      "labels": [
-        "exportprijs€ 2.300"
-      ],
-      "title": "Renault Mégane",
-      "type": "ESTATE 1.2 TCE ZEN",
-      "price": "3400",
-      "year": "2017",
-      "fuelType": "benzine",
-      "mileage": "136663",
-      "make": "Renault",
-      "model": "Mégane ESTATE 1.2 TCE ZEN",
-      "gearbox": "handgeschakeld",
-      "exportPrice": "2300",
-      "damage": "bumper\nmotorkap\nachterklep\nachterschade\nbumper\nalle airbags oké\nauto kan rijdend mee\nchassis oké",
-      "slug": "megane-estate-12-tce-zen-estate-12-tce-zen",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1516158/8a2550d09b096a3f49f750961adc4caa~v100065942.jpg"
     },
     {
       "id": "1772251",
