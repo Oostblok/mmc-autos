@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:32:27.519Z",
+  "updated": "2026-12-23T08:24:32.926Z",
   "cars": [
     {
       "id": "1516158",
@@ -428,29 +428,6 @@
       "damage": "bumper\nvoorscherm\nwielophanging rechts\nairbags voor stuk\nalle airbags oké\nchassis oké\nmotor loopt",
       "slug": "ibiza-14-reference-14-reference",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834744/18d67ac1839886aa1ba0945f67512502~v196902350.jpg"
-    },
-    {
-      "id": "1834732",
-      "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/mercedes-vito-111-cdi-functional-lang/o/1834732",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1834732/ec3950991467838efe2c77b4e0e82021~v196901723.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Mercedes Vito",
-      "type": "111 CDI Functional Lang",
-      "year": "2018",
-      "fuelType": "diesel",
-      "mileage": "154599",
-      "make": "Mercedes",
-      "model": "Vito 111 CDI Functional Lang",
-      "gearbox": "handgeschakeld",
-      "engineSize": "1598 CC",
-      "power": "84 kW",
-      "color": "wit",
-      "bodyType": "bestelauto",
-      "damage": "bumper\ndorpel\ngebruikssporen\nalle airbags oké\nbestelwagen is verrijdbaar\nbestelwagen kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "vito-111-cdi-functional-lang-111-cdi-functional-lang",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1834732/036ad0241102aca9d6d3d8d9357547a0~v196901723.jpg"
     },
     {
       "id": "1834024",
