@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:24:32.926Z",
+  "updated": "2026-12-24T08:23:30.925Z",
   "cars": [
     {
       "id": "1516158",
@@ -613,27 +613,6 @@
       "damage": "motorschade\ndeur achter\ndeur voor\nachterscherm\nparkeerschade\nalle airbags oké\nchassis oké\ncoolers oké\nrecht op de wielen",
       "slug": "a6-avant-20-tfsi-s-edition-automaat-20-tfsi-s-edition-automaat",
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1800029/7cf8000591bb3e8065147e3e1d0bd128~v187583995.jpg"
-    },
-    {
-      "id": "1831700",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-1-6-gdi-hybrid-first-edition/o/1831700",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1831700/d4fdd495a42196559a2be359d94600bc~v196129435.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Kia Niro",
-      "type": "1.6 GDi Hybrid First Edition",
-      "year": "2017",
-      "fuelType": "hybride benzine",
-      "mileage": "252684",
-      "make": "Kia",
-      "model": "Niro 1.6 GDi Hybrid First Edition",
-      "gearbox": "automaat",
-      "engineSize": "1580 CC",
-      "color": "blauw",
-      "damage": "bumper\nachterklep\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "niro-16-gdi-hybrid-first-edition-16-gdi-hybrid-first-edition",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1831700/e7bca514be18df477324594edef5a7ba~v196129435.jpg"
     },
     {
       "id": "1831564",
