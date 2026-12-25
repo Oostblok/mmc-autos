@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-24T08:23:30.925Z",
+  "updated": "2026-12-25T08:40:19.702Z",
   "cars": [
     {
       "id": "1516158",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-2-tce-zen/o/1516158",
       "image": "https://www.schadeautos.nl/cache/picture/15/1516158/e6dec36ac891edeb6c6b7c5b21eafbfb~v100065942.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 1.995"
       ],
       "title": "Renault Mégane",
@@ -28,7 +27,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretech-blue-lion/o/1810810",
       "image": "https://www.schadeautos.nl/cache/picture/15/1810810/8448f9ff8f209d9288f348ae4d17463b~v190686284.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 2.850"
       ],
       "title": "Peugeot 2008",
@@ -51,9 +49,7 @@
       "id": "1822381",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/honda-civic-2-0-e-hev-elegance/o/1822381",
       "image": "https://www.schadeautos.nl/cache/picture/15/1822381/5667cb28fb81753caaad62838b685091~v193783259.jpg",
-      "labels": [
-        "nieuw"
-      ],
+      "labels": [],
       "title": "Honda Civic",
       "type": "2.0 e:HEV Elegance",
       "price": "8900",
@@ -75,7 +71,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-180-lease-edition-ambition/o/1819383",
       "image": "https://www.schadeautos.nl/cache/picture/15/1819383/15bf8df22ae90c1c62b0434c196b0fec~v193020167.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 4.950"
       ],
       "title": "Mercedes A‑klasse",
@@ -1048,18 +1043,16 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-zafira-tourer-1-4-turbo-business-executive-automaat/o/1728559",
       "image": "https://www.schadeautos.nl/cache/picture/15/1728559/8295523c50e49b2335e91cec215a0f1f~v165460227.jpg",
       "labels": [
-        "exportprijs€ 6.350"
+        "verkocht"
       ],
       "title": "Opel Zafira",
       "type": "TOURER 1.4 Turbo Business Executive Automaat",
-      "price": "7950",
       "year": "2017",
       "fuelType": "benzine",
       "mileage": "99225",
       "make": "Opel",
       "model": "Zafira TOURER 1.4 Turbo Business Executive Automaat",
       "gearbox": "automaat",
-      "exportPrice": "6350",
       "engineSize": "1364 CC",
       "color": "grijs",
       "damage": "bumper\nkoplamp links\nmotorkap\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
