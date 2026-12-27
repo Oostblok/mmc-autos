@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:15:18.153Z",
+  "updated": "2026-12-27T08:19:22.732Z",
   "cars": [
     {
       "id": "1516158",
@@ -562,29 +562,6 @@
       "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1829129/0972251595971c207dc4cdd54adeec5d~v195461841.jpg"
     },
     {
-      "id": "1815271",
-      "link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-panda-1-2-edizione-cool/o/1815271",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1815271/9ba084890fae0342c9dbf87f056910a2~v191892123.jpg",
-      "labels": [
-        "verkocht"
-      ],
-      "title": "Fiat Panda",
-      "type": "1.2 Edizione Cool",
-      "year": "2011",
-      "fuelType": "benzine",
-      "mileage": "38466",
-      "make": "Fiat",
-      "model": "Panda 1.2 Edizione Cool",
-      "gearbox": "handgeschakeld",
-      "engineSize": "1242 CC",
-      "power": "50 kW",
-      "color": "paars",
-      "bodyType": "mpv",
-      "damage": "achterscherm\ndeur achter\ndorpel\ngebruikssporen\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
-      "slug": "panda-12-edizione-cool-12-edizione-cool",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1815271/5fa1ae2c2db8438b17c7c71be2078d3f~v191892123.jpg"
-    },
-    {
       "id": "1800029",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a6-avant-2-0-tfsi-s-edition-automaat/o/1800029",
       "image": "https://www.schadeautos.nl/cache/picture/15/1800029/cbb6357318087cba68eb40cdbd37ea64~v187583995.jpg",
@@ -775,7 +752,7 @@
     {
       "id": "1830174",
       "link": "https://www.schadeautos.nl/nl/schade/bestelwagens/opel-combo-1-6d-l2h1-innovation/o/1830174",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1830174/34ed16beb51128bc50a091311efd06d2~v195692933.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1830174/0d4109113bfd57e2ee6cdac17d45bd93~v195692933.jpg",
       "labels": [],
       "title": "Opel Combo",
       "type": "1.6D L2H1 Innovation",
@@ -1041,7 +1018,7 @@
     {
       "id": "1728559",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-zafira-tourer-1-4-turbo-business-executive-automaat/o/1728559",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1728559/8295523c50e49b2335e91cec215a0f1f~v165460227.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1728559/f8c0782e1e536b696516c582b543ba5b~v165460227.jpg",
       "labels": [
         "verkocht"
       ],
@@ -1057,7 +1034,7 @@
       "color": "grijs",
       "damage": "bumper\nkoplamp links\nmotorkap\nalle airbags oké\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen",
       "slug": "zafira-tourer-14-turbo-business-executive-automaat-tourer-14-turbo-business-executive-automaat",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1728559/afdabfa29fa3527686caa9e379d6158e~v165460227.jpg"
+      "lazyImage": "https://www.schadeautos.nl/picture/15/m/1728559/f8c0782e1e536b696516c582b543ba5b~v165460227.jpeg"
     },
     {
       "id": "1814346",
@@ -1161,7 +1138,7 @@
     {
       "id": "1817607",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-2-tce-gt-line/o/1817607",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1817607/7304a696a5457eddc6181e32c755bbd2~v192499181.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1817607/ea3b7051b18677a01fc3a68d905adae7~v192499181.jpg",
       "labels": [
         "exportprijs€ 3.690"
       ],
@@ -1695,7 +1672,7 @@
     {
       "id": "1767681",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-6-gdi-comfortline/o/1767681",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1767681/a280ece5ca743583a81388b05c559661~v177391317.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1767681/ff122e0b19af0db44233a143658ef4f9~v177391317.jpg",
       "labels": [
         "exportprijs€ 3.450"
       ],
@@ -1765,7 +1742,7 @@
     {
       "id": "1787267",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-sports-tourer-1-6-cdti-innovation/o/1787267",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1787267/44d1689cd56cb349313bb858f05e58b3~v183108813.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1787267/a253f9b208f3eac01d8f7515f13c0e65~v183108813.jpg",
       "labels": [
         "exportprijs€ 4.200"
       ],
@@ -1862,7 +1839,7 @@
     {
       "id": "1795654",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-v-70-1-6-t4-summum-automaat/o/1795654",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1795654/03fdd301275fc7391d80d78867424e83~v186118518.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1795654/6ba7e779f4fbbae5ef9de999e1ec48bf~v186118518.jpg",
       "labels": [
         "exportprijs€ 2.750"
       ],
@@ -1982,7 +1959,7 @@
     {
       "id": "1768439",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-180-ambition/o/1768439",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1768439/08c6fa2503bf05b0f50c1577a261b75c~v177560200.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1768439/ea0d61b83fd1428bec66b23c8145404b~v177560200.jpg",
       "labels": [],
       "title": "Mercedes A‑klasse",
       "type": "180 Ambition",
@@ -2043,12 +2020,12 @@
       "bodyType": "hatchback",
       "damage": "bumper\nachterscherm\ndeur voor\nvoorscherm\nachterscherm\ndeur achter\ngordelspanner links stuk\nportierairbag links stuk\nauto is verrijdbaar\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen\nRemslang is lek\nSpoorstangen zijn krom",
       "slug": "c3-10-puretech-collection-10-puretech-collection",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1656899/e4a0b7120cf2934d4754f91457d66d87~v144106342.jpg"
+      "lazyImage": "https://www.schadeautos.nl/picture/15/m/1656899/39c917ba5bfca02dc505bdc3985ae70e~v144106342.jpeg"
     },
     {
       "id": "1675931",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c4-picasso-1-2-puretech-selection/o/1675931",
-      "image": "https://www.schadeautos.nl/cache/picture/15/1675931/22851b0f81a76c8406442a2eac38a3c2~v150088323.jpg",
+      "image": "https://www.schadeautos.nl/picture/15/o/1675931/5fff6cfafc00bc9aa6b131a335fc13b3~v150088323.jpg",
       "labels": [
         "exportprijs€ 3.450"
       ],
@@ -2066,7 +2043,7 @@
       "color": "blauw",
       "damage": "bumper\nvoorruit\nairbags voor stuk\ngordelspanner links stuk\nauto is verrijdbaar\nauto kan rijdend mee\nchassis oké\ncoolers oké\nmotor loopt\nrecht op de wielen\nbumperbalk",
       "slug": "c4-picasso-12-puretech-selection-picasso-12-puretech-selection",
-      "lazyImage": "https://www.schadeautos.nl/cache/picture/15/1675931/656a8bb1d5a4e7c965db17cb82ba582d~v150088323.jpg"
+      "lazyImage": "https://www.schadeautos.nl/picture/15/m/1675931/5fff6cfafc00bc9aa6b131a335fc13b3~v150088323.jpeg"
     },
     {
       "id": "1691064",
