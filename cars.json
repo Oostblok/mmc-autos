@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:01:39.157Z",
+  "updated": "2026-12-31T09:00:45.570Z",
   "cars": [
     {
       "id": "1839370",
@@ -1521,10 +1521,11 @@
       "id": "1815370",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/honda-jazz-1-4-hybrid-business-mode/o/1815370",
       "image": "https://www.schadeautos.nl/cache/picture/15/1815370/9fad82be2d875fcfc40eb0f3781c057e~v191895098.jpg",
-      "labels": [],
+      "labels": [
+        "verkocht"
+      ],
       "title": "Honda Jazz",
       "type": "1.4 Hybrid Business Mode",
-      "price": "5500",
       "year": "2011",
       "fuelType": "hybride benzine",
       "mileage": "157158",
