@@ -1,12 +1,11 @@
 {
-  "updated": "2027-01-01T09:23:48.137Z",
+  "updated": "2027-01-02T08:51:23.523Z",
   "cars": [
     {
       "id": "1839370",
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-250-prestige/o/1839370",
       "image": "https://www.schadeautos.nl/cache/picture/15/1839370/9dc4ef0c92d8cbf139f9510812becfbe~v198553554.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 6.750"
       ],
       "title": "Mercedes Cla‑klasse",
@@ -32,7 +31,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-mpi-comfortplusline/o/1839366",
       "image": "https://www.schadeautos.nl/cache/picture/15/1839366/5282f4481b762c48709b75715437c144~v198552729.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 3.350"
       ],
       "title": "Kia Picanto",
@@ -57,7 +55,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-gla-180-ambition-automaat-amg-line/o/1839365",
       "image": "https://www.schadeautos.nl/cache/picture/15/1839365/f2f3e5a97c3c510d89590011e0959fa2~v198552343.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 3.850"
       ],
       "title": "Mercedes GLA",
@@ -82,7 +79,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-1-0-t-gdi-comfort/o/1839359",
       "image": "https://www.schadeautos.nl/cache/picture/15/1839359/6fdaef76849d3e55f7ba76ef7268f35d~v198550939.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 3.650"
       ],
       "title": "Hyundai I‑20",
@@ -107,7 +103,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-3008-1-2-puretech-blue-lease-premium-automaat/o/1839350",
       "image": "https://www.schadeautos.nl/cache/picture/15/1839350/77c29a73be393287fff155ebbc4b20b1~v198548384.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 6.750"
       ],
       "title": "Peugeot 3008",
@@ -132,7 +127,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-note-1-2-black-edition-n-tec/o/1839332",
       "image": "https://www.schadeautos.nl/cache/picture/15/1839332/fd9d90fb73a4e6c914c59b6d726a6909~v198542875.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 3.950"
       ],
       "title": "Nissan Note",
@@ -158,7 +152,6 @@
       "link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-usa-f-150-5-4l-sport/o/1839330",
       "image": "https://www.schadeautos.nl/cache/picture/15/1839330/d3385e8c0896ffb748cdd242b7838bfe~v198542231.jpg",
       "labels": [
-        "nieuw",
         "exportprijs€ 7.350"
       ],
       "title": "Ford USA F‑150",
